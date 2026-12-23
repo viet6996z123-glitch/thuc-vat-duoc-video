@@ -1,0 +1,91 @@
+name: Deploy GitHub Pages Video Player
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages-deploy"
+  cancel-in-progress: false
+
+jobs:
+  prepare-pages:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Ensure static FFmpeg
+        run: |
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            curl -fSL "https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz" -o /tmp/ffmpeg.tar.xz
+            tar -xf /tmp/ffmpeg.tar.xz -C /tmp
+            sudo cp /tmp/ffmpeg-master-latest-linux64-gpl/bin/ffmpeg /usr/local/bin/
+            sudo cp /tmp/ffmpeg-master-latest-linux64-gpl/bin/ffprobe /usr/local/bin/
+            sudo chmod +x /usr/local/bin/ffmpeg /usr/local/bin/ffprobe
+          fi
+
+      - name: Download Release v1.0 assets & optimize MP4 for fast web streaming
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p dist site build/slides
+          gh release download v1.0 --dir dist
+          ls -lh dist/
+
+          # Extract crisp poster thumbnail from slide 1
+          ffmpeg -y -ss 1 -i dist/Thuc_Vat_Duoc_Tong_Hop_3_Bai.mp4 -vframes 1 build/slides/slide_01.png
+
+          # Re-encode video track with stillimage + fast preset (2fps, crf 26) -> crisp HD ~50-65MB for instant browser streaming!
+          ffmpeg -y -i dist/Thuc_Vat_Duoc_Tong_Hop_3_Bai.mp4 \
+            -map 0:v -map 0:a -map_metadata 0 -map_chapters 0 \
+            -c:v libx264 -tune stillimage -preset veryfast -crf 26 -r 2 -g 10 -pix_fmt yuv420p \
+            -c:a copy -movflags +faststart \
+            dist/Thuc_Vat_Duoc_Tong_Hop_3_Bai_web.mp4
+
+          mv dist/Thuc_Vat_Duoc_Tong_Hop_3_Bai_web.mp4 dist/Thuc_Vat_Duoc_Tong_Hop_3_Bai.mp4
+          ls -lh dist/Thuc_Vat_Duoc_Tong_Hop_3_Bai.mp4
+
+          # Generate interactive GitHub Pages site + updated release notes
+          python -u -c "
+          import sys; sys.path.insert(0, 'scripts')
+          from pathlib import Path
+          import generate_web
+          mp4 = Path('dist/Thuc_Vat_Duoc_Tong_Hop_3_Bai.mp4')
+          size_mb = mp4.stat().st_size / (1024 * 1024)
+          generate_web.build_site(Path('dist'), Path('site'), mp4.name, size_mb)
+          "
+
+          # Upload optimized fast-loading MP4 back to Release v1.0 (keeping full 1h05m HD quality & chapters!)
+          gh release upload v1.0 dist/Thuc_Vat_Duoc_Tong_Hop_3_Bai.mp4 --clobber
+          gh release edit v1.0 --notes-file dist/release_notes.md
+          ls -lh site/
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload GitHub Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: prepare-pages
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
