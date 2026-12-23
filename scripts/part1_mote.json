@@ -1,0 +1,497 @@
+[
+  {
+    "id": "01",
+    "part": "intro",
+    "part_label": "GIỚI THIỆU KHÓA ÔN TẬP",
+    "toc_title": "Mở đầu & Giới thiệu tổng quan 3 bài",
+    "toc_level": 1,
+    "layout": "cover",
+    "title": "THỰC VẬT DƯỢC – TỔNG HỢP 3 CHUYÊN ĐỀ TRỌNG TÂM",
+    "subtitle": "Bài 1: Tế bào & Mô thực vật  •  Bài 2: Cơ quan sinh dưỡng – Rễ  •  Bài 3: Cơ quan sinh sản & Danh pháp",
+    "bullets": [
+      "Bám sát 100% bài giảng PGS.TS. Nguyễn Thành Triết (ĐH Y khoa Phạm Ngọc Thạch)",
+      "Kết hợp giáo trình Thực vật dược – PGS.TS. Trương Thị Đẹp & tài liệu Dược liệu",
+      "Minh họa trực tiếp bằng hình ảnh, sơ đồ và vi phẫu gốc từ slide bài giảng",
+      "Hệ thống hóa đầy đủ mục lục, bảng so sánh và từ khóa vàng ôn thi trắc nghiệm"
+    ],
+    "images": [
+      {"file": "mote_11_cautao_tb.jpg", "caption": "Bài 1: Tế bào & Mô thực vật"},
+      {"file": "re_02_mien_re.jpg", "caption": "Bài 2: Cơ quan sinh dưỡng – Rễ"},
+      {"file": "cqss_62_daihoa.jpg", "caption": "Bài 3: Cơ quan sinh sản & Danh pháp"}
+    ],
+    "narration": "Xin chào các bạn sinh viên Dược. Chào mừng các bạn đến với video bài giảng tổng hợp chuyên sâu học phần Thực vật Dược, được xây dựng bám sát trọn bộ bài giảng của Phó Giáo sư Tiến sĩ Nguyễn Thành Triết tại Trường Đại học Y khoa Phạm Ngọc Thạch, đồng thời chuẩn hóa và bổ sung chi tiết từ giáo trình Thực vật Dược của Phó Giáo sư Tiến sĩ Trương Thị Đẹp cùng các tài liệu tham khảo dược liệu. Trong hơn ba mươi phút sắp tới, chúng ta sẽ đi qua toàn bộ ba chuyên đề nền tảng và quan trọng bậc nhất của môn học: thứ nhất là Đại cương về Tế bào và sáu loại Mô thực vật; thứ hai là Cơ quan sinh dưỡng Rễ, bao gồm hình thái, giải phẫu cấp một, cấp hai và các cấu tạo bất thường; và thứ ba là Cơ quan sinh sản gồm Hoa, Quả, Hạt cùng hệ thống Phân loại và Danh pháp thực vật. Toàn bộ video đều sử dụng trực tiếp hình ảnh sơ đồ và ảnh vi phẫu thật trích từ bài giảng của thầy để giúp các bạn vừa nghe hiểu bản chất, vừa nhớ mặt hình ảnh cho cả thi lý thuyết lẫn thực tập."
+  },
+  {
+    "id": "02",
+    "part": "intro",
+    "part_label": "MỤC LỤC TOÀN KHÓA",
+    "toc_title": "Mục lục chi tiết & Lộ trình ôn thi",
+    "toc_level": 2,
+    "layout": "toc",
+    "title": "MỤC LỤC CHI TIẾT VIDEO TỔNG HỢP",
+    "subtitle": "Lộ trình 3 chuyên đề lớn với mốc thời gian chính xác theo từng phần",
+    "bullets": [],
+    "images": [],
+    "narration": "Trước khi bắt đầu, hãy cùng điểm qua mục lục chi tiết của toàn bộ video. Các mốc thời gian hiển thị trên màn hình cũng được tích hợp sẵn thành từng chương trong tệp video và trên thanh mục lục của trang web để bạn có thể bấm nhảy nhanh tới đúng phần cần ôn lại bất cứ lúc nào. Bài một về Tế bào và Mô thực vật giúp bạn xây dựng nền tảng vi học, hiểu cấu tạo vách tế bào, sáu kiểu biến đổi vách, lạp thể, không bào và sáu nhóm mô thực vật. Bài hai về Cơ quan sinh dưỡng Rễ giúp bạn nắm chắc các miền của rễ, mười dạng rễ cây, bảng so sánh kinh điển giữa rễ cấp một lớp Ngọc lan và lớp Hành, cơ chế hình thành cấu tạo cấp hai, hai kiểu hậu thể và bốn nhóm cấu tạo bất thường ở rễ. Cuối cùng, Bài ba về Cơ quan sinh sản và Danh pháp hệ thống hóa toàn bộ kiến thức về cụm hoa, cấu tạo hoa, bảy kiểu đính noãn, phân loại quả, biến đổi từ noãn sang hạt, cùng sáu bậc phân loại và quy tắc danh pháp kép Latin. Nào, chúng ta cùng bắt đầu ngay với Bài một!"
+  },
+  {
+    "id": "03",
+    "part": "bai1",
+    "part_label": "BÀI 1: TẾ BÀO & MÔ THỰC VẬT",
+    "toc_title": "BÀI 1: ĐẠI CƯƠNG – TẾ BÀO & MÔ THỰC VẬT",
+    "toc_level": 1,
+    "layout": "section",
+    "title": "BÀI 1: ĐẠI CƯƠNG – TẾ BÀO & MÔ THỰC VẬT",
+    "subtitle": "Nền tảng giải phẫu học thực vật và kiểm nghiệm vi học dược liệu",
+    "bullets": [
+      "Phần 1: Tế bào thực vật – Cấu tạo, Vách tế bào & 6 sự biến đổi của vách",
+      "Phần 2: Lạp thể, Không bào & Thành phần hóa học dịch không bào",
+      "Phần 3: 6 loại Mô thực vật – Mô phân sinh, Mô mềm, Mô che chở",
+      "Phần 4: Mô nâng đỡ (Mô dày vs Mô cứng), Mô dẫn (Gỗ – Libe) & Mô tiết"
+    ],
+    "images": [
+      {"file": "mote_03_tb_intro.jpg", "caption": "Tế bào thực vật – đơn vị cơ bản của giới thực vật"},
+      {"file": "mote_11_cautao_tb.jpg", "caption": "Các bào quan và thành phần chính của tế bào thực vật"}
+    ],
+    "narration": "Chúng ta bước vào chuyên đề đầu tiên: Đại cương về Tế bào và Mô thực vật. Trong ngành Dược, nắm vững phần tế bào và mô là chìa khóa bắt buộc không chỉ để vượt qua học phần Thực vật Dược, mà còn để học tốt Dược liệu học và Kiểm nghiệm dược liệu sau này. Bởi vì khi soi kính hiển vi một lát cắt vi phẫu hay một mẫu bột dược liệu, thứ bạn nhận diện chính là các tế bào có vách biến đổi, các tinh thể trong không bào, các kiểu lỗ khí, lông che chở, mô cứng, mạch gỗ và mô tiết. Trong bài này, chúng ta sẽ đi lần lượt từ cấu tạo tổng quát tế bào thực vật, phân tích sâu cấu trúc ba lớp và sáu kiểu biến đổi của vách tế bào, tìm hiểu lạp thể và không bào với các hoạt chất làm thuốc quan trọng, rồi chuyển sang hệ thống đầy đủ sáu loại mô thực vật có mạch."
+  },
+  {
+    "id": "04",
+    "part": "bai1",
+    "part_label": "BÀI 1: TẾ BÀO & MÔ THỰC VẬT",
+    "toc_title": "1.1. Đặc điểm thực vật & Phương pháp nghiên cứu tế bào",
+    "toc_level": 2,
+    "layout": "split",
+    "title": "1.1. Đặc điểm thực vật & Phương pháp nghiên cứu tế bào",
+    "bullets": [
+      "Thực vật là sinh vật tự dưỡng, tổng hợp chất hữu cơ nhờ quá trình quang hợp.",
+      "Tế bào là đơn vị cơ bản về cấu trúc và chức năng (thực vật đơn bào và đa bào).",
+      "Tế bào thực vật gồm 3 bộ phận chính: Vách tế bào, Tế bào chất và Không bào.",
+      "Kích thước phổ biến: 10 – 100 µm (mô phân sinh: 10 – 30 µm; sợi gai dài tới 20 cm).",
+      "Phương pháp quan sát: KHV quang học, KHV điện tử truyền qua (TEM), KHV điện tử quét (SEM), KHV huỳnh quang."
+    ],
+    "exam_tip": "Nhớ phân biệt TEM (truyền qua – xem siêu cấu trúc bên trong tế bào) và SEM (quét – xem bề mặt 3D như hạt phấn, biểu bì).",
+    "images": [
+      {"file": "mote_04_khv1.jpg", "caption": "Kính hiển vi quang học"},
+      {"file": "mote_05_khv2.jpg", "caption": "Kính hiển vi điện tử truyền qua (TEM)"},
+      {"file": "mote_06_khv3.jpg", "caption": "Kính hiển vi điện tử quét (SEM)"}
+    ],
+    "narration": "Đầu tiên, nhắc về đặc trưng của giới Thực vật: đây là nhóm sinh vật tự dưỡng, có khả năng tổng hợp các chất hữu cơ cần thiết cho cơ thể sống từ nước và khí cacbonic nhờ quá trình quang hợp. Tế bào chính là đơn vị cơ bản về cả cấu trúc lẫn chức năng của cơ thể thực vật, phân chia giới này thành thực vật đơn bào và thực vật đa bào. Một tế bào thực vật điển hình được cấu tạo từ ba phần lớn: vách tế bào bao bọc bên ngoài, khối tế bào chất bên trong chứa nhân và các bào quan, cùng hệ thống không bào. Về kích thước, hầu hết tế bào thực vật nằm trong khoảng từ mười đến một trăm micromet; riêng tế bào mô phân sinh ở thực vật bậc cao nhỏ hơn, trung bình mười đến ba mươi micromet; tuy nhiên có những trường hợp ngoại lệ rất dài như tế bào sợi gai có thể dài tới hai mươi centimet. Để nghiên cứu tế bào, người ta dùng ba nhóm phương pháp: phương pháp quan sát bằng kính hiển vi gồm kính hiển vi quang học, kính hiển vi điện tử truyền qua TEM, kính hiển vi điện tử quét SEM và kính hiển vi huỳnh quang; phương pháp tách và nuôi cấy tế bào; và phương pháp nghiên cứu thành phần hóa học của tế bào."
+  },
+  {
+    "id": "05",
+    "part": "bai1",
+    "part_label": "BÀI 1: TẾ BÀO & MÔ THỰC VẬT",
+    "toc_title": "1.2. Cấu tạo tế bào thực vật & So sánh TBTV vs TBĐV",
+    "toc_level": 2,
+    "layout": "split",
+    "title": "1.2. Cấu tạo tổng quát & Khác biệt giữa TBTV và TBĐV",
+    "bullets": [
+      "Vách tế bào rắn chắc và đàn hồi bao quanh màng sinh chất.",
+      "Chất nguyên sinh: tế bào chất bao quanh nhân và các bào quan (lạp thể, ty thể, bộ Golgi, ribosome, peroxisome, lưới nội sinh chất).",
+      "Thành phần không có tính sống: không bào, tinh thể muối, giọt dầu, hạt tinh bột...",
+      "Tế bào thực vật CÓ nhưng tế bào động vật không có: Vách tế bào, Lạp thể (và không bào lớn).",
+      "Tế bào thực vật KHÔNG CÓ: Tiêu thể (lysosome) và Trung tử (ở thực vật bậc cao)."
+    ],
+    "exam_tip": "Câu hỏi kinh điển: Tế bào thực vật KHÔNG có tiêu thể (chức năng thoái hóa chất được đảm nhiệm bởi Không bào) và KHÔNG có trung tử.",
+    "images": [
+      {"file": "mote_11_cautao_tb.jpg", "caption": "Sơ đồ đầy đủ các thành phần trong tế bào thực vật"},
+      {"file": "mote_12_tbtv_tbdv.jpg", "caption": "So sánh trực quan tế bào thực vật và tế bào động vật"}
+    ],
+    "narration": "Quan sát sơ đồ cấu tạo tổng quát của tế bào thực vật trên hình, các bạn thấy lớp ngoài cùng là vách tế bào ít nhiều rắn chắc và đàn hồi. Sát bên trong vách là màng sinh chất bao bọc lấy chất nguyên sinh ở trạng thái trương nước. Chất nguyên sinh bao gồm chất tế bào bao quanh nhân, hạch nhân và các bào quan sống như lạp thể, ty thể, bộ máy Golgi, ribosome, peroxisome, lưới nội sinh chất nhám và lưới nội sinh chất trơn. Bên cạnh đó, trong tế bào thực vật còn có những thành phần không mang tính sống nhưng cực kỳ có giá trị định danh trong ngành Dược, bao gồm không bào, các tinh thể muối như tinh thể hình kim hay hình cầu gai, các giọt dầu và hạt tinh bột. Điểm phân biệt cực kỳ hay ra đề thi trắc nghiệm giữa tế bào thực vật và tế bào động vật đó là: tế bào thực vật có vách tế bào và lạp thể, trong khi không có tiêu thể và không có trung tử. Vai trò thoái hóa các chất tương tự tiêu thể ở tế bào động vật sẽ do không bào thực vật đảm nhận."
+  },
+  {
+    "id": "06",
+    "part": "bai1",
+    "part_label": "BÀI 1: TẾ BÀO & MÔ THỰC VẬT",
+    "toc_title": "1.3. Vách tế bào: Chức năng & Cấu tạo 3 lớp",
+    "toc_level": 2,
+    "layout": "split",
+    "title": "1.3. Vách tế bào: Chức năng & Cấu tạo 3 lớp",
+    "bullets": [
+      "Chức năng: Ngăn cách tế bào, tạo hình dạng vững chắc, bảo vệ chống tác nhân gây bệnh, cân bằng áp suất thẩm thấu.",
+      "1. Phiến giữa: Hình thành khi phân bào, gắn kết 2 tế bào liền kề; bản chất là pectat calcium.",
+      "2. Vách sơ cấp: Dày 1–3 µm; gồm 9–25% cellulose, 10–35% pectin, 25–50% hemicellulose, ~15% protein (extensins, lectins).",
+      "Tế bào mô mềm chỉ có Phiến giữa và Vách sơ cấp.",
+      "3. Vách thứ cấp: Dày ≥ 4 µm, nằm giữa vách sơ cấp và màng sinh chất; ở mô gỗ gồm 41–45% cellulose, 30% hemicellulose, 22–28% lignin."
+    ],
+    "exam_tip": "Thứ tự từ NGOÀI vào TRONG: Phiến giữa (pectat calcium) → Vách sơ cấp (1–3 µm) → Vách thứ cấp (≥ 4 µm) → Màng sinh chất → Tế bào chất.",
+    "images": [
+      {"file": "mote_13_vach_3lop.jpg", "caption": "Sơ đồ 3 lớp của vách tế bào thực vật"},
+      {"file": "mote_16_phiengiua.jpg", "caption": "Phiến giữa gắn kết 2 tế bào cạnh nhau"},
+      {"file": "mote_17_vach_chitiet.jpg", "caption": "Cấu trúc siêu hiển vi: vi sợi cellulose, hemicellulose và pectin"}
+    ],
+    "narration": "Bây giờ chúng ta đi sâu vào vách tế bào thực vật. Vách tế bào có bốn chức năng cốt lõi: ngăn cách các tế bào với nhau và với môi trường ngoài; tạo cho tế bào một hình dạng nhất định và sự vững chắc cơ học; bảo vệ tế bào trước sự xâm nhập của vi khuẩn, virus hay nấm bệnh; và duy trì cân bằng áp suất thẩm thấu để tế bào không bị vỡ khi hút nước. Về cấu tạo từ ngoài vào trong, vách tế bào gồm ba lớp. Lớp ngoài cùng là phiến giữa, hình thành ngay khi tế bào mẹ phân chia thành hai tế bào con, đóng vai trò như lớp keo gắn chặt hai tế bào liền kề với thành phần chính là pectat canxi; khi pectin bị hòa tan, chẳng hạn lúc quả chín mềm, các tế bào sẽ gắn kết yếu hơn. Tiếp theo vào trong là vách sơ cấp do tế bào chất tiết ra, dày khoảng một đến ba micromet, chứa khoảng chín đến hai mươi lăm phần trăm cellulose, mười đến ba mươi lăm phần trăm pectin, hai mươi lăm đến năm mươi phần trăm hemicellulose và khoảng mười lăm phần trăm protein gồm extensin giúp tăng trưởng và lectin giúp nhận biết phân tử bên ngoài. Lưu ý rằng tế bào mô mềm chỉ có phiến giữa và vách sơ cấp. Lớp trong cùng, nằm giữa vách sơ cấp và màng sinh chất, là vách thứ cấp dày từ bốn micromet trở lên, cứng chắc hơn nhiều. Ở mô gỗ, vách thứ cấp giàu cellulose khoảng bốn mươi mốt đến bốn mươi lăm phần trăm, ba mươi phần trăm hemicellulose và hai mươi hai đến hai mươi tám phần trăm chất gỗ lignin."
+  },
+  {
+    "id": "07",
+    "part": "bai1",
+    "part_label": "BÀI 1: TẾ BÀO & MÔ THỰC VẬT",
+    "toc_title": "1.4. Lỗ vách tế bào & Thành phần hóa học vách",
+    "toc_level": 2,
+    "layout": "split",
+    "title": "1.4. Lỗ vách, Sợi liên bào & Hóa học vách tế bào",
+    "bullets": [
+      "Lỗ vách tế bào: giúp nước, khí và chất hòa tan trao đổi giữa các tế bào liền kề.",
+      "Vách thứ cấp có 2 loại lỗ: Lỗ đơn và Lỗ viền; khi vách rất dày (mô cứng) lỗ kéo dài thành ống trao đổi.",
+      "Sợi liên bào: các sợi nhỏ li ti xuyên qua lỗ và ống trao đổi, nối liền tế bào chất các tế bào cạnh nhau.",
+      "Cellulose: polymer thẳng, KHÔNG nhánh, gồm 7.000 – 15.000 phân tử glucose.",
+      "Hemicellulose: polymer CÓ nhánh, chuỗi ngắn 500 – 3.000 đơn vị nhiều loại đường (nhiều nhất là xylose).",
+      "Pectin: polysaccharid phức tạp nối α-1,4-acid galacturonic, dạng keo ưa nước cao."
+    ],
+    "exam_tip": "So sánh nhanh: Cellulose = thẳng, chỉ gồm glucose (7.000–15.000); Hemicellulose = có nhánh, chuỗi ngắn (500–3.000), chủ yếu xylose.",
+    "images": [
+      {"file": "mote_18_lo_don_vien.jpg", "caption": "Hai kiểu lỗ trên vách thứ cấp: Lỗ đơn và Lỗ viền"},
+      {"file": "mote_20_lo_vach.jpg", "caption": "Cấu trúc chi tiết lỗ trên vách tế bào"},
+      {"file": "mote_21_ong_traodoi.jpg", "caption": "Tế bào mô cứng với hệ thống ống trao đổi rõ nét"}
+    ],
+    "narration": "Do sự dày lên không đồng đều của vách sơ cấp và vách thứ cấp, trên vách tế bào chừa lại các lỗ giúp nước, không khí và chất hòa tan dễ dàng di chuyển từ tế bào này sang tế bào khác. Trên tế bào có vách thứ cấp xuất hiện hai loại lỗ đặc trưng là lỗ đơn và lỗ viền. Ở những tế bào có vách hóa gỗ cực dày như tế bào mô cứng mà bạn thấy trên hình bên phải, các lỗ kéo dài xuyên qua lớp vách dày tạo thành các ống trao đổi hình tia rất dễ nhận diện dưới kính hiển vi. Xuyên qua các lỗ và ống trao đổi đó là những sợi liên bào nhỏ li ti nối thông tế bào chất giữa các tế bào lân cận. Về bản chất hóa học, bạn cần phân biệt rạch ròi ba thành phần của khung vách: Cellulose là một polymer mạch thẳng không phân nhánh, chỉ cấu tạo từ một loại đường duy nhất là glucose với độ dài bảy nghìn đến mười lăm nghìn gốc. Ngược lại, Hemicellulose là polymer có nhánh với chuỗi ngắn hơn nhiều, khoảng năm trăm đến ba nghìn đơn vị, cấu tạo từ nhiều loại đường khác nhau như xylose, mannose, galactose, rhamnose và arabinose, trong đó xylose chiếm nhiều nhất. Còn Pectin là polysaccharid phức tạp chứa liên kết alpha một bốn acid galacturonic, có bản chất keo vô định hình mềm dẻo và rất ưa nước, giúp duy trì độ ngậm nước cao cho các vách tế bào non."
+  },
+  {
+    "id": "08",
+    "part": "bai1",
+    "part_label": "BÀI 1: TẾ BÀO & MÔ THỰC VẬT",
+    "toc_title": "1.5. Biến đổi vách tế bào (P1): Hóa nhầy, khoáng, bần",
+    "toc_level": 2,
+    "layout": "split",
+    "title": "1.5. Sự biến đổi của vách tế bào (1): Hóa nhầy – Hóa khoáng – Hóa bần",
+    "bullets": [
+      "1. Sự hóa nhầy: Mặt trong vách phủ lớp chất nhầy hút nước phồng lên và nhớt.",
+      "Phân biệt: Tạo chất nhầy (tăng tiết chất pectic tích ở gian bào) ≠ Tạo gôm (tăng tiết pectic + tiêu hủy một số tế bào).",
+      "2. Sự hóa khoáng: Tẩm thêm SiO₂ (thân Mộc tặc, lá Lúa) hoặc CaCO₃ tạo bào thạch (họ Bầu bí, họ Vòi voi).",
+      "3. Sự hóa bần: Tẩm suberin (giàu acid béo, không thấm nước & khí) phủ lên vách sơ cấp chứ không cẩn vào.",
+      "Gặp ở mô che chở thứ cấp (bần); ở tế bào nội bì, suberin chỉ tẩm tạo thành đai Caspary."
+    ],
+    "exam_tip": "Phân biệt chuẩn: Hóa bần = PHỦ lên vách sơ cấp (không thấm nước & khí); Tạo gôm có kèm TIÊU HỦY tế bào còn tạo chất nhầy thì không.",
+    "images": [
+      {"file": "mote_23_hoanhay.jpg", "caption": "Biến đổi hóa nhầy ở vách tế bào"},
+      {"file": "mote_24_hoaban1.jpg", "caption": "Sự hóa bần ở mô che chở thứ cấp"},
+      {"file": "mote_25_hoaban2.jpg", "caption": "Lớp tế bào hóa bần tẩm suberin"}
+    ],
+    "narration": "Tùy theo chức năng sinh lý của từng loại mô, vách cellulose có thể trải qua sáu sự biến đổi quan trọng. Chúng ta xét ba kiểu đầu tiên. Thứ nhất là sự hóa nhầy: mặt trong của vách tế bào phủ thêm lớp chất nhầy có khả năng hút nước mạnh, phồng to và tạo cảm giác trơn nhớt. Ở đây cần phân biệt hai khái niệm hay bị hỏi bẫy trong đề thi: sự tạo chất nhầy chỉ do sự tăng tiết chất pectic rồi hóa nhầy và tích tụ trong các khoảng gian bào; còn sự tạo gôm thì ngoài việc tăng tiết chất pectic còn đi kèm với sự tiêu hủy một số tế bào. Thứ hai là sự hóa khoáng: biểu bì của một số bộ phận được tẩm thêm các chất vô cơ, tiêu biểu là tẩm silic dioxit tạo độ nhám cứng ở thân cây Mộc tặc và lá Lúa, hoặc tẩm canxi cacbonat tạo thành các thể bào thạch rất đặc trưng ở họ Bầu bí và họ Vòi voi. Thứ ba là sự hóa bần: chất bần hay suberin giàu acid béo nên hoàn toàn không thấm nước và không thấm khí. Đặc biệt chú ý rằng suberin phủ thành lớp lên mặt trong vách sơ cấp chứ không cẩn trực tiếp vào khung cellulose. Sự hóa bần gặp điển hình ở lớp bần của mô che chở thứ cấp, còn ở tầng nội bì của rễ cấp một thì suberin chỉ tẩm thành một dải hẹp gọi là đai Caspary."
+  },
+  {
+    "id": "09",
+    "part": "bai1",
+    "part_label": "BÀI 1: TẾ BÀO & MÔ THỰC VẬT",
+    "toc_title": "1.6. Biến đổi vách tế bào (P2): Hóa cutin, sáp, gỗ",
+    "toc_level": 2,
+    "layout": "split",
+    "title": "1.6. Sự biến đổi của vách tế bào (2): Hóa cutin – Hóa sáp – Hóa gỗ",
+    "bullets": [
+      "4. Sự hóa cutin: Phủ ở vách ngoài tế bào biểu bì (bản chất lipid), giúp giảm thoát hơi nước.",
+      "Cutin dễ bong khỏi vách cellulose do đàn hồi kém hơn; bắt màu XANH VÀNG với phẩm lục iod.",
+      "5. Sự hóa sáp: Bên ngoài lớp cutin phủ thêm lớp sáp mỏng (quả Bí, thân Mía, lá Bắp cải).",
+      "6. Sự hóa gỗ (lignin): Tẩm vào vách mạch gỗ, sợi, mô cứng, mô mềm già.",
+      "Lignin giàu carbon, nghèo oxy hơn cellulose → cứng, giòn, ít thấm nước; CẨN vào sườn cellulose và có thể xâm nhập ra phiến giữa → tế bào không đổi hình dạng được."
+    ],
+    "exam_tip": "Nhớ nhanh thuốc nhuộm vi phẫu: Cutin nhuộm xanh vàng bởi phẩm lục iod; Hóa gỗ CẨN vào sườn cellulose (khác Hóa bần là PHỦ lên).",
+    "images": [
+      {"file": "mote_26_hoacutin.jpg", "caption": "Lớp cutin phủ ngoài biểu bì giảm thoát hơi nước"},
+      {"file": "mote_28_hoasap.jpg", "caption": "Lớp phấn sáp phủ ngoài lớp cutin"},
+      {"file": "mote_30_hoago.jpg", "caption": "Tế bào có vách hóa gỗ (lignin) cứng và giòn"}
+    ],
+    "narration": "Tiếp theo là ba sự biến đổi vách còn lại. Thứ tư là sự hóa cutin: xảy ra ở mặt ngoài vách của các tế bào biểu bì lá và thân non. Cutin có bản chất lipid, không thấm nước nên giúp cây giảm thiểu sự thoát hơi nước. Do tính đàn hồi của cutin kém hơn cellulose nên lớp màng cutin dễ bị bong tách khỏi vách cellulose. Một chi tiết rất hay ra thi thực hành vi học là cutin bắt màu xanh vàng khi nhuộm bằng phẩm lục iod. Thứ năm là sự hóa sáp: ở một số loài cây, phía ngoài lớp cutin còn được phủ thêm một lớp sáp trắng mịn giúp chống thấm và phản xạ ánh sáng, dễ thấy nhất trên vỏ quả Bí đao, thân cây Mía hay bề mặt lá Bắp cải. Thứ sáu và vô cùng phổ biến trong vi phẫu là sự hóa gỗ. Chất gỗ lignin giàu carbon và nghèo oxy hơn cellulose nên làm vách trở nên rất cứng, giòn, ít thấm nước và kém đàn hồi. Khác với suberin chỉ phủ lớp, chất gỗ lignin được tạo ra từ tế bào chất rồi cẩn trực tiếp vào bộ khung cellulose của vách sơ cấp và vách thứ cấp, thậm chí xâm nhập ra cả phiến giữa. Khi đã hóa gỗ hoàn toàn, tế bào không còn khả năng thay đổi hình dạng và thường trở thành tế bào chết, gặp điển hình ở mạch gỗ, sợi mô cứng, tế bào mô cứng và mô mềm già. Riêng ở mạch ngăn còn non, quá trình tẩm gỗ diễn ra từ từ để tế bào vẫn kịp kéo dài."
+  },
+  {
+    "id": "10",
+    "part": "bai1",
+    "part_label": "BÀI 1: TẾ BÀO & MÔ THỰC VẬT",
+    "toc_title": "1.7. Lạp thể & Không bào (Cấu tạo, Chức năng)",
+    "toc_level": 2,
+    "layout": "split",
+    "title": "1.7. Lạp thể & Không bào trong tế bào thực vật",
+    "bullets": [
+      "Lạp thể (chỉ có ở TBTV) gồm 3 loại:",
+      "• Lục lạp: Màu xanh lục (diệp lục tố), gặp nhiều ở lá & quả non → quang hợp tạo chất hữu cơ.",
+      "• Sắc lạp: Màu khác xanh lục – cam (caroten), vàng (xanthophyll/diệp hoàng), đỏ (lycopen ở Cà chua, capsanthin ở Ớt chín).",
+      "• Vô sắc lạp: Không màu – Bột lạp (tích tinh bột), Đạm lạp, Dầu lạp.",
+      "Không bào: Bao bởi màng không bào (tonoplast), chứa dịch không bào; nhuộm sống bằng đỏ trung hòa hoặc lam cresyl rất loãng.",
+      "Chức năng Không bào: Trao đổi nước (áp suất thẩm thấu), thoái hóa chất (giàu protease, ribonuclease, glycosidase), tích lũy dự trữ & hoạt chất thứ cấp."
+    ],
+    "exam_tip": "Phân biệt sắc tố: Caroten, lycopen, capsanthin nằm trong SẮC LẠP (không tan trong nước); còn Anthocyan và flavon tan trong DỊCH KHÔNG BÀO.",
+    "images": [
+      {"file": "mote_32_lapthe.jpg", "caption": "Sơ đồ các dạng lạp thể thực vật"},
+      {"file": "mote_33_saclac.jpg", "caption": "Sắc lạp tạo màu cam, vàng, đỏ ở hoa và quả chín"},
+      {"file": "mote_34_botlap.jpg", "caption": "Bột lạp tích lũy hạt tinh bột (vô sắc lạp)"}
+    ],
+    "narration": "Rời vách tế bào đi vào bên trong tế bào chất, chúng ta chú ý hai cấu trúc đặc trưng nhất của thực vật là Lạp thể và Không bào. Lạp thể chỉ có ở tế bào thực vật và chia làm ba nhóm. Nhóm thứ nhất là lục lạp, chứa sắc tố diệp lục màu xanh lục, tập trung dày đặc ở lá cây và quả non để thu năng lượng ánh sáng mặt trời phục vụ quang hợp. Nhóm thứ hai là sắc lạp, mang các sắc tố không tan trong nước có màu khác xanh lục: màu cam của caroten, màu vàng của diệp hoàng xanthophyll, màu đỏ của lycopen trong quả Cà chua chín và capsanthin trong quả Ớt chín. Nhóm thứ ba là vô sắc lạp, không có màu sắc, chuyên tích lũy chất dự trữ, gồm bột lạp tạo tinh bột, đạm lạp và dầu lạp. Tiếp theo là không bào: ở tế bào non không bào nhỏ và rải rác, còn ở tế bào trưởng thành chúng hợp lại thành túi rất lớn chiếm phần lớn thể tích tế bào, được bao bọc bởi màng tonoplast và chứa đầy dịch tế bào. Khi làm tiêu bản nhuộm sống không bào, người ta dùng phẩm đỏ trung hòa hoặc lam cresyl rất loãng. Không bào đảm nhiệm ba vai trò lớn: điều hòa trao đổi nước và giúp tế bào lớn lên nhờ áp suất thẩm thấu; chứa nhiều enzym thủy phân như protease, ribonuclease và glycosidase giúp thoái hóa chất tương tự tiêu thể ở động vật; và là kho chứa khổng lồ các chất dự trữ lẫn sản phẩm thứ cấp làm thuốc."
+  },
+  {
+    "id": "11",
+    "part": "bai1",
+    "part_label": "BÀI 1: TẾ BÀO & MÔ THỰC VẬT",
+    "toc_title": "1.8. Thành phần hóa học dịch không bào & Hoạt chất Dược liệu",
+    "toc_level": 2,
+    "layout": "table",
+    "title": "1.8. Thành phần hóa học của Dịch không bào",
+    "subtitle": "Nước chiếm 90–95% (ở hạt chín chỉ còn 5%) cùng các nhóm chất hòa tan & kết tinh quan trọng",
+    "table": {
+      "headers": ["Nhóm thành phần", "Đặc điểm & Hoạt chất tiêu biểu", "Ví dụ cây thuốc / Bộ phận"],
+      "rows": [
+        ["Chất dự trữ", "Glucid (glucose, fructose, saccarose, inulin tan trong nước/kết tinh cồn), Protid (hạt aleurone), Lipid (hiếm)", "Các loại củ, quả, hạt dự trữ"],
+        ["Tinh thể cặn bã", "CaSO₄; CaCO₃; Calci oxalat (hình khối, lăng trụ, cầu gai, hình kim dài, cát oxalat)", "CaCO₃: lá Đa, họ Ô rô, họ Gai; Cát oxalat: Canh-ki-na, họ Cà (Solanaceae)"],
+        ["Sắc tố & Acid hữu cơ", "Anthocyan (pH acid: đỏ, trung tính: tím, kiềm: xanh); Flavon (vàng); acid citric, malic, tartric, oxalic", "Chanh (citric), Táo tây (malic), Nho (tartric), Chua me đất (oxalic)"],
+        ["Alkaloid (làm thuốc)", "Nicotin, strychnin, morphin, quinin, cafein, atropin, cocain, ephedrin", "Thuốc lá, hạt Mã tiền, Thuốc phiện, vỏ Canh-ki-na, Cà phê, Cà độc dược, Coca, Ma hoàng"],
+        ["Glycosid, Tanin, Vitamin", "Saponin, thevetin, neriolin; Tanin; Vitamin B1, A, C, E", "Bồ kết, hạt Thông thiên, lá Trúc đào; Trà, Ổi, Sim; Cám gạo, Cà rốt, Chanh"]
+      ]
+    },
+    "exam_tip": "Nhớ bảng đổi màu Anthocyan theo pH: Acid = ĐỎ, Trung tính = TÍM, Kiềm = XANH! Và Inulin hòa tan trong nước, kết tinh trong cồn.",
+    "images": [
+      {"file": "mote_08_hinhdang.jpg", "caption": "Các dạng tế bào và tinh thể dự trữ dưới kính hiển vi"}
+    ],
+    "narration": "Trang bảng này tổng hợp toàn bộ thành phần hóa học trong dịch không bào – một phần cực kỳ sát với chuyên ngành Dược học. Nước chiếm tới chín mươi đến chín mươi lăm phần trăm dịch không bào, riêng ở hạt chín chỉ còn khoảng năm phần trăm. Nhóm chất dự trữ gồm glucid tan như glucose, fructose, saccarose và đặc biệt là inulin hòa tan hoàn toàn trong nước nhưng kết tinh trong cồn; protid dạng acid amin hay hạt aleurone; còn lipid rất hiếm gặp vì không tan trong nước. Nhóm chất cặn bã vô cùng hữu ích khi kiểm nghiệm bột dược liệu gồm canxi sulfat, canxi cacbonat gặp ở lá Đa, họ Ô rô, họ Gai, và phổ biến nhất là tinh thể canxi oxalat với năm hình dạng: hình khối, lăng trụ, cầu gai, hình kim dài và cát oxalat đặc trưng cho vỏ Canh-ki-na hay họ Cà. Về sắc tố tan trong dịch không bào, hãy nhớ quy luật đổi màu của anthocyan: môi trường acid có màu đỏ, trung tính có màu tím và kiềm chuyển sang màu xanh; còn màu vàng thuộc nhóm flavon. Các acid hữu cơ gồm acid citric trong chanh, malic trong táo tây, tartric trong nho và oxalic trong chua me đất. Cuối cùng là kho hoạt chất dược liệu quý giá tích tụ trong không bào: các alkaloid như nicotin ở thuốc lá, strychnin ở hạt mã tiền, morphin ở nhựa thuốc phiện, quinin ở vỏ canh-ki-na, cafein ở cà phê, atropin ở cà độc dược, cocain ở lá coca, ephedrin ở ma hoàng; các glycosid như saponin ở bồ kết, thevetin ở hạt thông thiên, neriolin ở lá trúc đào; tanin trong lá trà, búp ổi, sim và các vitamin."
+  },
+  {
+    "id": "12",
+    "part": "bai1",
+    "part_label": "BÀI 1: TẾ BÀO & MÔ THỰC VẬT",
+    "toc_title": "2.1. Khái niệm Mô thực vật & Mô phân sinh (Sơ cấp – Thứ cấp)",
+    "toc_level": 2,
+    "layout": "split",
+    "title": "2.1. Khái niệm Mô thực vật & 1. Mô phân sinh",
+    "bullets": [
+      "Mô: nhóm tế bào phân hóa giống nhau về cấu trúc để cùng đảm nhiệm một chức năng nhất định.",
+      "Thực vật có mạch có 6 loại mô: (1) Mô phân sinh, (2) Mô mềm, (3) Mô che chở, (4) Mô nâng đỡ, (5) Mô dẫn, (6) Mô tiết.",
+      "Mô phân sinh: tế bào non ở 'trạng thái phôi sinh' chưa phân hóa, vách mỏng cellulose, xếp khít, phân chia rất mạnh giúp cây lớn suốt đời.",
+      "• Mô phân sinh sơ cấp: ở đầu ngọn rễ, đầu ngọn thân, hoặc ở lóng (họ Lúa) → giúp cây mọc DÀI.",
+      "• Mô phân sinh thứ cấp: gồm 1 lớp tế bào phân chia theo hướng tiếp tuyến tạo dãy xuyên tâm → giúp tăng trưởng CHIỀU NGANG (ở Hạt trần & Lớp Ngọc lan)."
+    ],
+    "exam_tip": "Họ Lúa (Poaceae) có mô phân sinh sơ cấp ở LÓNG giúp thân mọc dài nhanh dù bị cắt ngọn!",
+    "images": [
+      {"file": "mote_36_mps_cap12.jpg", "caption": "Sơ đồ mô phân sinh sơ cấp và mô phân sinh thứ cấp"},
+      {"file": "mote_37_mps_socap1.jpg", "caption": "Mô phân sinh ngọn thân"},
+      {"file": "mote_38_mps_socap2.jpg", "caption": "Mô phân sinh ngọn rễ"}
+    ],
+    "narration": "Chúng ta bước sang phần hai của Bài một: Mô thực vật. Mô là tập hợp những tế bào phân hóa giống nhau về cấu trúc để cùng thực hiện một chức năng sinh lý nhất định; một số mô phức tạp như gỗ và libe đôi khi được gọi là vùng. Dựa theo chức năng sinh lý, thực vật có mạch được chia thành đúng sáu loại mô: mô phân sinh, mô mềm, mô che chở, mô nâng đỡ, mô dẫn và mô tiết. Loại mô đầu tiên là mô phân sinh, đóng vai trò nguồn gốc sinh ra tất cả năm loại mô còn lại. Mô phân sinh cấu tạo bởi các tế bào non ở trạng thái phôi sinh chưa phân hóa, vách mỏng bằng cellulose, xếp khít nhau không có khoảng gian bào và phân chia cực kỳ mãnh liệt giúp thực vật sinh trưởng liên tục suốt cuộc đời. Mô phân sinh chia hai loại: mô phân sinh sơ cấp nằm ở đỉnh ngọn rễ, đỉnh ngọn thân và đặc biệt ở các lóng của họ Lúa, giúp cơ quan mọc dài ra; còn mô phân sinh thứ cấp chỉ có ở ngành Hạt trần và lớp Ngọc lan, cấu tạo bởi một lớp tế bào phân chia theo hướng tiếp tuyến tạo nên các dãy tế bào xuyên tâm, giúp rễ và thân cây to ra theo chiều ngang."
+  },
+  {
+    "id": "13",
+    "part": "bai1",
+    "part_label": "BÀI 1: TẾ BÀO & MÔ THỰC VẬT",
+    "toc_title": "2.2. Hai tầng phát sinh thứ cấp: Tầng sinh bần & Tượng tầng",
+    "toc_level": 2,
+    "layout": "split",
+    "title": "2.2. Phân biệt 2 loại Mô phân sinh thứ cấp",
+    "bullets": [
+      "1. Tầng phát sinh bần – lục bì (tầng bì sinh / tầng sinh vỏ / tầng phát sinh ngoài):",
+      "   • Vị trí KHÔNG cố định trong vùng vỏ.",
+      "   • Tăng kích thước vùng VỎ (ngoài sinh bần, trong sinh lục bì).",
+      "2. Tầng phát sinh libe – gỗ (Tượng tầng / tầng sinh gỗ / tầng phát sinh trong):",
+      "   • Vị trí CỐ ĐỊNH (nằm giữa libe và gỗ).",
+      "   • Tăng kích thước vùng TRUNG TRỤ (ngoài sinh libe 2, trong sinh gỗ 2).",
+      "Cả hai đều gồm 1 lớp tế bào phân chia tiếp tuyến, tạo các dãy tế bào xuyên tâm đều đặn."
+    ],
+    "exam_tip": "Bẫy trắc nghiệm siêu kinh điển: Tầng sinh bần–lục bì có vị trí KHÔNG cố định (tăng vùng vỏ); Tượng tầng có vị trí CỐ ĐỊNH (tăng trung trụ).",
+    "images": [
+      {"file": "mote_39_tang_sinh_ban.jpg", "caption": "Tầng phát sinh bần – lục bì ở lớp vỏ thân"},
+      {"file": "mote_44_tuongtang.jpg", "caption": "Tượng tầng ở vi phẫu cây Lưỡi rắn trắng (Hedyotis diffusa)"},
+      {"file": "mote_45_phanchia_tt.jpg", "caption": "Cơ chế phân chia tiếp tuyến của tế bào tượng tầng"}
+    ],
+    "narration": "Trong mô phân sinh thứ cấp có đúng hai tầng phát sinh mà bạn phải nắm lòng vì chúng sẽ xuất hiện lặp lại xuyên suốt cả bài Rễ lẫn bài Thân. Tầng thứ nhất là tầng phát sinh bần lục bì, còn gọi là tầng bì sinh, tầng sinh vỏ hay tầng phát sinh ngoài. Điểm đặc trưng của nó là vị trí không cố định, có thể hình thành từ ngay dưới biểu bì cho đến tận lớp vỏ sâu hoặc trụ bì; hoạt động của nó làm tăng kích thước vùng vỏ, sinh ra lớp bần ở mặt ngoài và lớp lục bì ở mặt trong. Tầng thứ hai là tầng phát sinh libe gỗ, hay còn gọi là tượng tầng, tầng sinh gỗ, tầng phát sinh trong. Khác với tầng sinh vỏ, tượng tầng luôn có vị trí cố định nằm giữa libe và gỗ, đảm nhiệm việc làm tăng kích thước vùng trung trụ bằng cách sinh libe cấp hai ra ngoài và gỗ cấp hai vào trong. Quan sát vi phẫu cây Lưỡi rắn trắng và sơ đồ phân chia của tượng tầng ở hình bên phải, bạn sẽ thấy rõ các tế bào mới sinh xếp thành từng hàng xuyên tâm thẳng tắp."
+  },
+  {
+    "id": "14",
+    "part": "bai1",
+    "part_label": "BÀI 1: TẾ BÀO & MÔ THỰC VẬT",
+    "toc_title": "2.3. Mô mềm (Nhu mô): 3 cách phân loại chính",
+    "toc_level": 2,
+    "layout": "split",
+    "title": "2.3. Mô mềm (Nhu mô / Mô dinh dưỡng)",
+    "bullets": [
+      "Đặc điểm: Tế bào sống, chưa phân hóa nhiều, vách mỏng cellulose, bắt đầu bong ở góc tạo khoảng gian bào.",
+      "1. Phân loại theo cách sắp xếp: Mô mềm đặc (xếp khít), Mô mềm đạo (gian bào nhỏ ở góc), Mô mềm khuyết (gian bào rất lớn).",
+      "2. Phân loại theo vị trí cơ quan: Mô mềm vỏ và Mô mềm tủy.",
+      "3. Phân loại theo chức năng:",
+      "   • Mô mềm đồng hóa: chứa nhiều lục lạp (lá, thân non) → Mô mềm giậu (hẹp dài, vuông góc biểu bì) & Mô mềm khuyết.",
+      "   • Mô mềm dự trữ: dự trữ dinh dưỡng (củ, quả, hạt), dự trữ khí (mô khí – cây thủy sinh), dự trữ nước (mô nước – cây mọng nước)."
+    ],
+    "exam_tip": "Mô mềm giậu gồm tế bào hẹp dài, xếp khít, VUÔNG GÓC với biểu bì mặt trên của lá, chứa cực nhiều lục lạp để quang hợp.",
+    "images": [
+      {"file": "mote_50_momem_sapxep.jpg", "caption": "Mô mềm đặc, mô mềm đạo và mô mềm khuyết"},
+      {"file": "mote_54_momem_vitri.jpg", "caption": "Mô mềm vỏ và mô mềm tủy trên vi phẫu"},
+      {"file": "mote_55_momem_donghoa.jpg", "caption": "Mô mềm đồng hóa: mô mềm giậu và mô mềm khuyết ở lá"}
+    ],
+    "narration": "Loại mô thứ hai là mô mềm, còn gọi là nhu mô hay mô dinh dưỡng. Mô mềm cấu tạo bởi những tế bào sống chưa phân hóa sâu, vách vẫn mỏng bằng cellulose nhưng đã bắt đầu bong nhẹ ở các góc tế bào để hình thành khoảng gian bào. Chúng ta phân loại mô mềm theo ba tiêu chí rõ rệt. Theo cách sắp xếp tế bào gồm mô mềm đặc khi các tế bào xếp khít nhau, mô mềm đạo khi có những khoảng gian bào nhỏ tại góc tế bào, và mô mềm khuyết khi khoảng gian bào phát triển thành các lỗ khuyết lớn. Theo vị trí trong cơ quan gồm mô mềm vỏ nằm ngoài trung trụ và mô mềm tủy nằm ở tâm. Theo chức năng sinh lý chia làm hai nhóm chính: mô mềm đồng hóa chứa nhiều lục lạp ở lá và thân non để quang hợp, trong đó mô mềm giậu gồm các tế bào hẹp dài xếp khít vuông góc với biểu bì mặt trên lá, còn mô mềm khuyết xếp thưa phía dưới; và mô mềm dự trữ gồm dự trữ chất dinh dưỡng như đường, tinh bột, hạt aleurone ở củ quả hạt, mô khí dự trữ không khí ở cây sống dưới nước, và mô nước ở các loài cây mọng nước."
+  },
+  {
+    "id": "15",
+    "part": "bai1",
+    "part_label": "BÀI 1: TẾ BÀO & MÔ THỰC VẬT",
+    "toc_title": "2.4. Mô che chở (P1): Biểu bì & 5 kiểu lỗ khí",
+    "toc_level": 2,
+    "layout": "split",
+    "title": "2.4. Mô che chở (1): Biểu bì & 5 kiểu Lỗ khí",
+    "bullets": [
+      "Mô che chở (Mô bì): nằm mặt ngoài cơ quan, tế bào xếp khít, vách biến đổi không thấm nước & khí.",
+      "Nhiệm vụ: Bảo vệ mô bên trong (chống bốc hơi nước, thay đổi nhiệt độ) và trao đổi chất với môi trường.",
+      "Biểu bì: 1 lớp tế bào sống phủ ngoài lá, thân non; vách dày không đều (vách ngoài dày hơn, phủ cutin).",
+      "Lỗ khí trên biểu bì thực hiện trao đổi khí & thoát hơi nước (đôi khi ẩn trong phòng ẩn lỗ khí).",
+      "5 kiểu lỗ khí (dựa theo tế bào bạn): Trực bào, Song bào, Vòng bào, Dị bào, Hỗn bào."
+    ],
+    "exam_tip": "Phân biệt 5 kiểu lỗ khí là câu hỏi trọng tâm thi cả lý thuyết lẫn thực tập: Trực bào (2 TB bạn vuông góc khe), Song bào (song song khe), Dị bào (3 TB bạn gồm 1 nhỏ hơn), Vòng bào (xếp vòng), Hỗn bào (giống TB biểu bì xung quanh).",
+    "images": [
+      {"file": "mote_64_bieubi.jpg", "caption": "Lớp biểu bì và màng cutin trên vi phẫu"},
+      {"file": "mote_68_lokhi.jpg", "caption": "Cấu tạo lỗ khí trên bề mặt biểu bì"},
+      {"file": "mote_73_5kieu_lokhi.jpg", "caption": "Sơ đồ 5 kiểu lỗ khí: Trực bào, Vòng bào, Hỗn bào, Song bào, Dị bào"},
+      {"file": "mote_80_lokhi_chitiet.jpg", "caption": "Ảnh hiển vi các kiểu lỗ khí đặc trưng"}
+    ],
+    "narration": "Loại mô thứ ba là mô che chở hay mô bì, nằm ở bề mặt ngoài cùng của các cơ quan thực vật với hai nhiệm vụ song song: bảo vệ các mô sống bên trong khỏi mất nước, thay đổi nhiệt độ và tác nhân gây hại, đồng thời điều tiết sự trao đổi khí với môi trường. Các tế bào mô che chở luôn xếp khít nhau và có vách biến đổi không thấm nước. Dạng mô che chở sơ cấp ở lá và thân non là biểu bì, gồm một lớp tế bào sống có vách ngoài dày hơn và phủ lớp cutin. Trên biểu bì mang các cấu trúc cực kỳ quan trọng trong định danh thực vật là lỗ khí, lỗ nước, lông che chở và lông tiết. Riêng về lỗ khí, bạn phải thuộc năm kiểu cơ bản dựa vào cách sắp xếp của các tế bào bạn xung quanh hai tế bào lỗ khí: kiểu trực bào có hai tế bào bạn với vách chung vuông góc với khe lỗ khí; kiểu song bào có tế bào bạn xếp song song với khe lỗ khí; kiểu dị bào có ba tế bào bạn trong đó một tế bào nhỏ hơn hẳn hai tế bào kia; kiểu vòng bào có nhiều tế bào bạn xếp thành một vòng bao quanh; và kiểu hỗn bào khi các tế bào xung quanh hoàn toàn không phân biệt được với tế bào biểu bì bình thường."
+  },
+  {
+    "id": "16",
+    "part": "bai1",
+    "part_label": "BÀI 1: TẾ BÀO & MÔ THỰC VẬT",
+    "toc_title": "2.5. Mô che chở (P2): Lông che chở, Bần, Lỗ vỏ & Thụ bì",
+    "toc_level": 2,
+    "layout": "split",
+    "title": "2.5. Mô che chở (2): Lông che chở – Bần – Lỗ vỏ – Thụ bì",
+    "bullets": [
+      "Lông che chở: do tế bào biểu bì phát triển; giúp giảm thoát hơi nước và là dấu hiệu soi bột dược liệu quan trọng.",
+      "Các dạng lông che chở: Đơn bào (thẳng, cong), Đa bào (1 dãy, phân nhánh), Hình thoi, Tỏa tròn (hình sao, hình khiên), Lông ngứa (chứa acid formic).",
+      "Mô che chở ở rễ: Tầng tẩm suberin, tầng suberoid và chóp rễ.",
+      "Bần: Mô che chở THỨ CẤP (chỉ có ở Hạt trần & Lớp Ngọc lan), gồm tế bào CHẾT, vách tẩm suberin, xếp thành dãy xuyên tâm.",
+      "Lỗ vỏ: nơi trao đổi khí trên lớp bần thân già.",
+      "Thụ bì (vỏ chết): gồm các lớp bần và toàn bộ các mô bị chết phía ngoài nó, rộp lên và bong nứt đặc trưng cho từng loài cây."
+    ],
+    "exam_tip": "Nhớ rõ: Biểu bì là TB SỐNG (sơ cấp); Bần là TB CHẾT (thứ cấp, xếp dãy xuyên tâm); Lông ngứa chứa acid formic!",
+    "images": [
+      {"file": "mote_85_longchecho.jpg", "caption": "Các dạng lông che chở đa dạng ở thực vật"},
+      {"file": "mote_118_ban_lovo.jpg", "caption": "Thân non (biểu bì) chuyển sang thân già (bần & lỗ vỏ)"},
+      {"file": "mote_119_thubi.jpg", "caption": "Cấu tạo Bần, Lỗ vỏ và Thụ bì (vỏ chết)"}
+    ],
+    "narration": "Cùng thuộc hệ thống mô che chở, bên cạnh lỗ khí còn có lông che chở phát triển từ tế bào biểu bì. Hình dạng và sự phân bố của lông che chở rất ổn định theo từng loài và họ thực vật nên là tiêu chuẩn vàng trong kiểm nghiệm bột dược liệu: ta có lông đơn bào thẳng hay cong, lông đa bào một dãy hoặc phân nhánh, lông hình thoi, lông tỏa tròn hình sao hay hình khiên như ở Cối xay hay Cà dại hoa trắng, và lông ngứa chứa acid formic gây rát da. Ở cơ quan rễ, mô che chở sơ cấp là chóp rễ, tầng tẩm suberin hoặc tầng suberoid. Khi thân và rễ của cây Hạt trần và Lớp Ngọc lan già đi, lớp biểu bì sơ cấp rụng đi và được thay thế bằng mô che chở thứ cấp là lớp bần do tầng phát sinh bần lục bì sinh ra. Khác với biểu bì là tế bào sống, bần gồm nhiều lớp tế bào chết có vách tẩm chất bần và xếp thành các dãy xuyên tâm rất đều đặn. Vì bần không thấm khí nên trên vỏ thân già hình thành các lỗ vỏ để cây hô hấp. Khi nhiều tầng sinh bần mới mọc sâu dần vào trong, các lớp bần cũ cùng toàn bộ mô chết nằm ngoài nó tạo thành lớp thụ bì hay vỏ chết, rộp lên và nứt bong theo kiểu đặc sắc của từng loài cây."
+  },
+  {
+    "id": "17",
+    "part": "bai1",
+    "part_label": "BÀI 1: TẾ BÀO & MÔ THỰC VẬT",
+    "toc_title": "2.6. Mô nâng đỡ (Mô cơ giới): So sánh Mô dày vs Mô cứng",
+    "toc_level": 2,
+    "layout": "table",
+    "title": "2.6. Mô nâng đỡ (Mô cơ giới): Mô dày vs Mô cứng",
+    "subtitle": "Tế bào có vách dày và cứng giúp cây vững chắc (Thân: vòng bên ngoài; Rễ: tập trung trung tâm)",
+    "table": {
+      "headers": ["Tiêu chí so sánh", "MÔ DÀY", "MÔ CỨNG"],
+      "rows": [
+        ["Trạng thái tế bào", "Tế bào SỐNG", "Tế bào CHẾT"],
+        ["Bản chất vách", "Cellulose và pectin (không hóa gỗ)", "Hóa gỗ (lignin) ít nhiều, rất cứng"],
+        ["Vị trí & Phạm vi", "Ngay dưới biểu bì thân non, cuống lá, gân lá (chủ yếu ở cây Lớp Ngọc lan)", "Nằm sâu trong các cơ quan đã ngừng mọc dài"],
+        ["Phân loại chi tiết", "4 kiểu: Mô dày góc, Mô dày tròn, Mô dày phiến, Mô dày xốp", "3 dạng: Tế bào mô cứng, Thể cứng (cương thể), Sợi mô cứng (sợi vỏ thật, sợi trụ bì, sợi libe, sợi gỗ)"]
+      ]
+    },
+    "exam_tip": "Cực hay hỏi thi: Mô dày là tế bào SỐNG, vách cellulose–pectin, gặp ở cơ quan non Lớp Ngọc lan; Mô cứng là tế bào CHẾT, vách HÓA GỖ!",
+    "images": [
+      {"file": "mote_123_monangdo.jpg", "caption": "Tổng quan các loại mô nâng đỡ"},
+      {"file": "mote_137_moday.jpg", "caption": "4 kiểu mô dày: góc, tròn, phiến, xốp"},
+      {"file": "mote_141_mocung.jpg", "caption": "Tế bào mô cứng và thể cứng hóa gỗ"}
+    ],
+    "narration": "Loại mô thứ tư là mô nâng đỡ, hay còn gọi là mô cơ giới, giữ vai trò như bộ khung xương làm cây cứng rắn. Về phân bố lực cơ học, ở thân cây mô nâng đỡ thường bố trí thành vòng ở vùng ngoại vi để chống uốn gãy do gió, còn ở rễ cây thì tập trung về vùng trung tâm để chịu lực kéo nhổ. Mô nâng đỡ chia thành hai loại tuyệt đối phải thuộc lòng bảng so sánh trong đề thi là mô dày và mô cứng. Mô dày gồm những tế bào sống, có vách dày lên nhưng bản chất vẫn là cellulose và pectin, chưa hóa gỗ nên vẫn mềm dẻo và co giãn theo sự lớn lên của cơ quan. Mô dày nằm ngay sát dưới lớp biểu bì của thân non, cuống lá và gân lá, đặc biệt phổ biến ở cây Lớp Ngọc lan, chia thành bốn kiểu theo chỗ vách dày lên là mô dày góc, mô dày tròn, mô dày phiến và mô dày xốp. Ngược lại, mô cứng cấu tạo từ những tế bào chết có vách hóa gỗ rất dày, nằm sâu bên trong các cơ quan đã hết khả năng mọc dài. Mô cứng gồm ba dạng: tế bào mô cứng đẳng kính, thể cứng hay cương thể có hình phân nhánh đặc biệt, và sợi mô cứng hình thoi dài gồm bốn loại theo vị trí là sợi vỏ thật, sợi trụ bì, sợi libe và sợi gỗ."
+  },
+  {
+    "id": "18",
+    "part": "bai1",
+    "part_label": "BÀI 1: TẾ BÀO & MÔ THỰC VẬT",
+    "toc_title": "2.7. Mô dẫn (P1 – Gỗ): Mạch ngăn, Mạch thông & Thành phần gỗ",
+    "toc_level": 2,
+    "layout": "split",
+    "title": "2.7. Mô dẫn (1) – Gỗ: Dẫn nhựa nguyên & Nâng đỡ",
+    "bullets": [
+      "Mô dẫn gồm tế bào dài xếp thành dãy dọc song song trục cơ quan: Gỗ (nhựa nguyên) và Libe (nhựa luyện).",
+      "Tế bào dẫn nhựa của Gỗ (tế bào CHẾT):",
+      "• Mạch ngăn (quản bào): Hình thoi 2 đầu nhọn, CÒN vách ngăn ngang không hóa gỗ.",
+      "   – Mạch vòng, mạch xoắn: phần non còn mọc dài (tạo gỗ 1).",
+      "   – Mạch ngăn hình thang: đặc sắc cho DƯƠNG XỈ.",
+      "   – Mạch ngăn chấm hình đồng tiền: hậu mộc của HẠT TRẦN.",
+      "• Mạch thông (mạch gỗ): Dài 3–5 m, KHÔNG còn vách ngăn ngang (cơ quan trưởng thành): mạch vạch, mạch mạng, mạch chấm (điểm).",
+      "Tế bào không dẫn nhựa của Gỗ: Sợi gỗ, Mô mềm gỗ (dọc, ngang – đưa nhựa luyện vào gỗ), Tia gỗ."
+    ],
+    "exam_tip": "Thuộc lòng 2 dấu hiệu phân loại bằng mạch ngăn: Mạch ngăn hình thang = DƯƠNG XỈ; Mạch ngăn chấm hình đồng tiền = HẠT TRẦN!",
+    "images": [
+      {"file": "mote_156_cautao_go.jpg", "caption": "Thành phần của gỗ: mạch gỗ, sợi gỗ, mô mềm gỗ, tia gỗ"},
+      {"file": "mote_159_machngan1.jpg", "caption": "Mạch ngăn: mạch vòng và mạch xoắn"},
+      {"file": "mote_162_machngan_dt.jpg", "caption": "Mạch ngăn có chấm hình đồng tiền ở Hạt trần"},
+      {"file": "mote_165_machthong.jpg", "caption": "Mạch thông: mạch vạch, mạch mạng, mạch điểm"}
+    ],
+    "narration": "Loại mô thứ năm là mô dẫn, bao gồm những tế bào kéo dài xếp nối tiếp nhau song song với trục cơ quan để vận chuyển hai dòng nhựa: gỗ dẫn nhựa nguyên gồm nước và muối khoáng từ rễ lên lá đồng thời nâng đỡ, còn libe dẫn nhựa luyện là sản phẩm quang hợp và chất hữu cơ hòa tan. Trước hết hãy phân tích thật kỹ mô gỗ. Các tế bào trực tiếp dẫn nhựa của gỗ đều là tế bào chết hóa gỗ, chia làm hai nhóm. Nhóm thứ nhất là mạch ngăn hay quản bào: đây là những tế bào hình thoi có hai đầu nhọn, xếp nối tiếp nhau nhưng vẫn còn giữ vách ngăn ngang không hóa gỗ giữa hai tế bào kế cận. Trong đó, mạch vòng và mạch xoắn gặp ở phần non của cây còn mọc dài, cấu tạo nên gỗ cấp một; mạch ngăn hình thang là đặc điểm cực kỳ đặc sắc cho ngành Dương xỉ; còn mạch ngăn có chấm hình đồng tiền là dấu hiệu nhận diện kinh điển của hậu mộc ngành Hạt trần. Nhóm thứ hai tiến hóa hơn là mạch thông hay mạch gỗ, hình thành ở cơ quan trưởng thành đã ngừng mọc dài: các vách ngăn ngang tiêu biến hoàn toàn tạo thành ống thông suốt có thể dài từ ba đến năm mét, gồm mạch vạch, mạch mạng và mạch chấm hay mạch điểm. Ngoài các mạch dẫn, mô gỗ còn có các thành phần không dẫn nhựa là sợi gỗ, tia gỗ và mô mềm gỗ dọc, ngang."
+  },
+  {
+    "id": "19",
+    "part": "bai1",
+    "part_label": "BÀI 1: TẾ BÀO & MÔ THỰC VẬT",
+    "toc_title": "2.8. Mô dẫn (P2 – Libe) & 6 kiểu bó dẫn",
+    "toc_level": 2,
+    "layout": "split",
+    "title": "2.8. Mô dẫn (2) – Libe & 6 kiểu Bó dẫn",
+    "bullets": [
+      "Libe dẫn nhựa luyện (sản phẩm quang hợp, hormone thực vật, chất dinh dưỡng hòa tan).",
+      "• Tế bào dẫn nhựa: Mạch rây – cấu tạo bởi các tế bào SỐNG, dài, xếp nối tiếp thành dãy dọc (có bản rây đục lỗ).",
+      "• Tế bào không dẫn nhựa: Tế bào kèm (đi sát mạch rây), Mô mềm libe, Tia libe và Sợi libe.",
+      "6 kiểu bó dẫn quan trọng trên lát cắt ngang:",
+      "   1. Bó xuyên tâm (libe & gỗ xếp xen kẽ – đặc trưng của RỄ cấp 1).",
+      "   2. Bó chồng (libe ngoài, gỗ trong – phổ biến ở thân).",
+      "   3. Bó chồng kép (libe cả 2 phía ngoài & trong gỗ – họ Bầu bí, họ Cà).",
+      "   4. Bó chồng kín (không có tượng tầng – Lớp Hành).",
+      "   5. Bó đồng tâm (libe bao gỗ hoặc gỗ bao libe) và 6. Bó chữ V."
+    ],
+    "exam_tip": "Phân biệt bản chất: Mạch gỗ (gỗ) là TB CHẾT, hóa gỗ; Mạch rây (libe) là TB SỐNG, vách cellulose và luôn có tế bào kèm hỗ trợ!",
+    "images": [
+      {"file": "mote_174_libe_tbkem.jpg", "caption": "Tế bào mạch rây và tế bào kèm của libe"},
+      {"file": "mote_175_go_libe_tt.jpg", "caption": "Vị trí Gỗ 1, Gỗ 2, Tượng tầng, Libe 2 và Libe 1"},
+      {"file": "mote_176_bodan1.jpg", "caption": "Minh họa các kiểu bó dẫn trên vi phẫu"},
+      {"file": "mote_179_bodan2.jpg", "caption": "Sơ đồ đối chiếu 6 kiểu bó dẫn thực vật"}
+    ],
+    "narration": "Ngược với mạch gỗ là tế bào chết, thành phần dẫn nhựa luyện của libe là mạch rây được cấu tạo bởi những tế bào sống kéo dài, xếp chồng nối tiếp thành dãy dọc với vách ngang đục nhiều lỗ như chiếc rây. Bên cạnh mạch rây luôn có các thành phần không trực tiếp dẫn nhựa gồm tế bào kèm giàu tế bào chất giúp điều phối hoạt động sống cho ống rây, mô mềm libe, tia libe và sợi libe. Khi gỗ và libe kết hợp lại trong các cơ quan thực vật, chúng tạo thành sáu kiểu bó dẫn kinh điển mà bạn cần nhận mặt được ngay trên hình cắt ngang: thứ nhất là bó xuyên tâm khi các bó libe và bó gỗ xếp xen kẽ nhau trên một vòng, đây là dấu hiệu chắc chắn của rễ cấp một; thứ hai là bó chồng hở với libe nằm ngoài, gỗ nằm trong và có tượng tầng ở giữa; thứ ba là bó chồng kép có cả libe ngoài lẫn libe trong kẹp lấy gỗ, thường gặp ở họ Bầu bí hay họ Cà; thứ tư là bó chồng kín không có tượng tầng đặc trưng của thân cây Lớp Hành; thứ năm là bó đồng tâm khi libe bao trọn gỗ hoặc gỗ bao trọn libe; và thứ sáu là bó gỗ hình chữ V kẹp lấy libe ở giữa."
+  },
+  {
+    "id": "20",
+    "part": "bai1",
+    "part_label": "BÀI 1: TẾ BÀO & MÔ THỰC VẬT",
+    "toc_title": "2.9. Mô tiết: Lông tiết, Túi tiết (3 kiểu) & Ống nhựa mủ",
+    "toc_level": 2,
+    "layout": "split",
+    "title": "2.9. Mô tiết: Các dạng chính & Ống nhựa mủ",
+    "bullets": [
+      "Đặc điểm: Tế bào SỐNG, vách cellulose, tiết ra chất bã/sản phẩm thứ cấp (tinh dầu, nhựa mủ, gôm, tanin...) thường đọng lại trong cây.",
+      "Các dạng mô tiết: Tế bào tiết, Biểu bì tiết, Lông tiết, Tuyến mật, Túi tiết, Ống tiết, Ống nhựa mủ.",
+      "Lông tiết: gặp rất nhiều ở dược liệu chứa tinh dầu (Húng quế, Tía tô, Râu mèo, Nhân trần, Đại bi, Kim ngân...).",
+      "3 kiểu hình thành Túi tiết / Ống tiết: Túi tiết tiêu bào, Túi tiết ly bào, Túi tiết tiêu ly bào.",
+      "Ống nhựa mủ (nhũ quản) tiết nhựa mủ trắng đục/ngà – gồm 3 loại:",
+      "   • Có đốt: một số loài họ Á phiện, họ Khoai lang.",
+      "   • Hình mạng: hầu hết các loài họ Á phiện.",
+      "   • Thật (không đốt): họ Trúc đào, họ Thầu dầu."
+    ],
+    "exam_tip": "Phân biệt 3 kiểu túi tiết: Ly bào (tế bào tách nhau ra tạo khoang), Tiêu bào (tế bào giữa tan hủy tạo khoang), Tiêu ly bào (kết hợp cả hai). Nhớ họ cây của 3 loại ống nhựa mủ!",
+    "images": [
+      {"file": "mote_183_motiet.jpg", "caption": "Một số dạng mô tiết phổ biến (Nguồn: PGS.TS. Trương Thị Đẹp)"},
+      {"file": "mote_224_tuitiet.jpg", "caption": "Túi tiết tinh dầu trên vi phẫu"},
+      {"file": "mote_226_tuitiet_3kieu.jpg", "caption": "3 kiểu túi tiết: tiêu bào, ly bào, tiêu ly bào"},
+      {"file": "mote_231_ongnhuamu.jpg", "caption": "Các dạng ống nhựa mủ (nhũ quản)"}
+    ],
+    "narration": "Loại mô thứ sáu và cũng vô cùng hấp dẫn đối với sinh viên Dược là mô tiết. Mô tiết cấu tạo bởi các tế bào sống có vách cellulose, tiết ra những chất thường được xem là sản phẩm thứ cấp hay chất bã của cây như tinh dầu, nhựa mủ, gôm, nhựa dầu và tanin, phần lớn đọng lại bên trong cây chứ không thải ra ngoài. Mô tiết gồm bảy dạng: tế bào tiết, biểu bì tiết, lông tiết, tuyến mật, túi tiết, ống tiết và ống nhựa mủ. Lông tiết mọc trên bề mặt biểu bì có cấu tạo gồm chân và đầu tiết, là dấu hiệu nhận diện rất rõ của các dược liệu giàu tinh dầu như Húng quế, Tía tô, Râu mèo, Rau om, Nhân trần hay Kim ngân. Túi tiết và ống tiết nằm sâu trong mô mềm được phân thành ba kiểu theo cơ chế hình thành: kiểu ly bào khi các tế bào tách rời nhau tạo khoảng trống, kiểu tiêu bào khi các tế bào ở tâm tự tan hủy để tạo khoang chứa chất tiết, và kiểu tiêu ly bào kết hợp cả hai cơ chế trên. Cuối cùng là ống nhựa mủ hay nhũ quản tiết dịch trắng đục hoặc màu ngà, gồm ba loại phải thuộc rõ họ thực vật đại diện: ống nhựa mủ có đốt gặp ở một số loài họ Á phiện và họ Khoai lang; ống nhựa mủ hình mạng gặp ở hầu hết các loài họ Á phiện; và ống nhựa mủ thật gặp ở họ Trúc đào và họ Thầu dầu."
+  },
+  {
+    "id": "21",
+    "part": "bai1",
+    "part_label": "BÀI 1: TẾ BÀO & MÔ THỰC VẬT",
+    "toc_title": "Tổng kết & Từ khóa vàng ôn thi Bài 1",
+    "toc_level": 2,
+    "layout": "cheat",
+    "title": "TỔNG KẾT & TỪ KHÓA VÀNG ÔN THI – BÀI 1",
+    "subtitle": "Chốt lại những điểm hay ra trắc nghiệm nhất trong chuyên đề Tế bào & Mô thực vật",
+    "bullets": [
+      "TBTV CÓ: Vách tế bào, Lạp thể  |  KHÔNG CÓ: Tiêu thể, Trung tử.",
+      "Vách 3 lớp: Phiến giữa (pectat Ca) → Sơ cấp (1–3 µm) → Thứ cấp (≥ 4 µm, có lỗ đơn/lỗ viền, ống trao đổi).",
+      "Cellulose: thẳng, glucose (7.000–15.000) ≠ Hemicellulose: nhánh, xylose nhiều nhất (500–3.000).",
+      "Biến đổi vách: Gôm (có tiêu hủy TB) ≠ Chất nhầy; Cutin nhuộm xanh vàng (lục iod); Bần PHỦ lên vách ≠ Gỗ CẨN vào sườn cellulose.",
+      "Không bào: Anthocyan (Acid: đỏ, Trung tính: tím, Kiềm: xanh); Inulin tan nước, kết tinh cồn.",
+      "Mô phân sinh thứ cấp: Tầng sinh bần (vị trí KHÔNG cố định, tăng vỏ) ≠ Tượng tầng (vị trí CỐ ĐỊNH, tăng trung trụ).",
+      "Mô che chở: 5 kiểu lỗ khí (Trực, Song, Dị, Vòng, Hỗn bào); Biểu bì (TB sống) ≠ Bần (TB chết, xuyên tâm).",
+      "Mô nâng đỡ: Mô dày (TB sống, cellulose–pectin: góc, tròn, phiến, xốp) ≠ Mô cứng (TB chết, hóa gỗ).",
+      "Mô dẫn: Mạch ngăn hình thang (Dương xỉ), chấm đồng tiền (Hạt trần); Mạch rây (TB sống + TB kèm).",
+      "Mô tiết: 3 kiểu túi tiết (Tiêu bào, Ly bào, Tiêu ly bào); Ống nhựa mủ thật (Trúc đào, Thầu dầu)."
+    ],
+    "images": [],
+    "narration": "Trước khi chuyển sang Bài hai, hãy cùng chốt lại mười từ khóa vàng dễ gặp nhất trong đề thi của Bài một. Một: tế bào thực vật có vách và lạp thể, nhưng không có tiêu thể và trung tử. Hai: thứ tự vách từ ngoài vào trong là phiến giữa bằng pectat canxi, vách sơ cấp một đến ba micromet và vách thứ cấp từ bốn micromet trở lên. Ba: cellulose là polymer thẳng chỉ gồm glucose, còn hemicellulose có nhánh và giàu xylose. Bốn: tạo gôm có tiêu hủy tế bào còn tạo chất nhầy thì không; cutin nhuộm xanh vàng bằng lục iod; bần phủ lên vách còn gỗ cẩn trực tiếp vào khung cellulose. Năm: anthocyan trong không bào có màu đỏ ở pH acid, tím ở trung tính và xanh ở kiềm. Sáu: tầng sinh bần lục bì có vị trí không cố định còn tượng tầng có vị trí cố định. Bảy: nhớ năm kiểu lỗ khí trực bào, song bào, dị bào, vòng bào, hỗn bào; biểu bì là tế bào sống còn bần là tế bào chết xếp dãy xuyên tâm. Tám: mô dày là tế bào sống vách cellulose pectin còn mô cứng là tế bào chết hóa gỗ. Chín: mạch ngăn hình thang ở Dương xỉ, mạch ngăn chấm đồng tiền ở Hạt trần, còn mạch rây của libe là tế bào sống đi kèm tế bào kèm. Và mười: ba kiểu túi tiết là tiêu bào, ly bào, tiêu ly bào; ống nhựa mủ thật gặp ở họ Trúc đào và Thầu dầu. Bây giờ, chúng ta bước sang Bài hai!"
+  }
+]

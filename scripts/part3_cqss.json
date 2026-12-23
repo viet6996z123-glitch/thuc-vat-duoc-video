@@ -1,0 +1,473 @@
+[
+  {
+    "id": "36",
+    "part": "bai3",
+    "part_label": "BÀI 3: CƠ QUAN SINH SẢN & DANH PHÁP",
+    "toc_title": "BÀI 3: CƠ QUAN SINH SẢN (HOA – QUẢ – HẠT) & DANH PHÁP",
+    "toc_level": 1,
+    "layout": "section",
+    "title": "BÀI 3: CƠ QUAN SINH SẢN & DANH PHÁP THỰC VẬT",
+    "subtitle": "Hoa – Quả – Hạt & Hệ thống Phân loại, 6 bậc Taxon và Danh pháp kép Latin",
+    "bullets": [
+      "Phần 1: Hoa – Hoa tự, Đế hoa, Bao hoa, Tiền khai hoa, Bộ nhị, Bộ nhụy & 7 kiểu Đính noãn",
+      "Phần 2: Hoa thức, Hoa đồ, 6 bước phân tích hoa & Ứng dụng dược liệu",
+      "Phần 3: Quả (Cấu tạo, Quả đơn – Quả tụ – Quả kép) & Hạt (Noãn → Hạt, Nội nhũ – Ngoại nhũ)",
+      "Phần 4: Phân loại học thực vật, 6 bậc phân loại cơ bản, Quy tắc danh pháp & 9 ngành thực vật bậc cao"
+    ],
+    "images": [
+      {"file": "cqss_62_daihoa.jpg", "caption": "Cơ quan sinh sản – tiêu chuẩn quan trọng hàng đầu trong phân loại thực vật"},
+      {"file": "cqss_120_sosanh_dinhnoan.jpg", "caption": "Các kiểu đính noãn trong bầu nhụy – trọng tâm phân tích hoa"}
+    ],
+    "narration": "Chúng ta bước vào chuyên đề thứ ba và cũng là chuyên đề có dung lượng kiến thức rất phong phú: Cơ quan sinh sản gồm Hoa, Quả, Hạt và Hệ thống Phân loại, Danh pháp thực vật. Trong Thực vật học, nếu cơ quan sinh dưỡng như rễ, thân, lá dễ biến đổi theo môi trường sống thì cơ quan sinh sản lại bảo thủ và ổn định hơn nhiều, nên chính Hoa, Quả và Hạt là tiêu chuẩn quan trọng và đáng tin cậy bậc nhất để phân loại cây thuốc. Trong phần này, chúng ta sẽ hệ thống hóa trọn vẹn chín mươi lăm slide bài giảng của Phó Giáo sư Tiến sĩ Nguyễn Thành Triết: từ các kiểu cụm hoa, cấu tạo từng vòng của hoa, bảy kiểu đính noãn, cách viết hoa thức và sáu bước phân tích hoa; tiếp theo là phân loại chi tiết các dạng quả và sự biến đổi từ noãn sang hạt; và khép lại bằng phần Danh pháp và các bậc phân loại thực vật với bảng đuôi Latin bắt buộc thuộc lòng."
+  },
+  {
+    "id": "37",
+    "part": "bai3",
+    "part_label": "BÀI 3: CƠ QUAN SINH SẢN & DANH PHÁP",
+    "toc_title": "4.1. Khái niệm Hoa & Cụm hoa đơn vô hạn",
+    "toc_level": 2,
+    "layout": "split",
+    "title": "4.1. Định nghĩa Hoa & Cụm hoa đơn vô hạn",
+    "bullets": [
+      "Định nghĩa: Hoa là cơ quan sinh sản của cây HẠT KÍN, cấu tạo bởi những lá biến đổi đặc biệt làm nhiệm vụ sinh sản.",
+      "Hoa tự (cách sắp xếp hoa trên cành): Hoa mọc riêng lẻ HOẶC Cụm hoa.",
+      "Cụm hoa đơn VÔ HẠN (trục chính sinh trưởng không ngừng, hoa nở từ dưới lên / từ ngoài vào trong) gồm 8 dạng:",
+      "• Chùm (hoa có cuống đính dọc trục chính)  • Bông (hoa KHÔNG cuống đính dọc trục chính).",
+      "• Bông đuôi sóc (bông rủ xuống)  • Bông mo (trục nạc, có lá bắc lớn gọi là mo bao ngoài – họ Ráy).",
+      "• Buồng (họ Cau)  • Ngù (cuống hoa dưới dài hơn trên, đưa các hoa lên cùng mặt phẳng).",
+      "• Tán (cuống hoa xuất phát từ 1 điểm như nan dù)  • Đầu (đế cụm hoa phình to mang hoa không cuống: đồng giao / dị giao – họ Cúc)."
+    ],
+    "exam_tip": "Phân biệt nhanh: Chùm = có cuống; Bông = không cuống; Ngù = cuống dài ngắn khác nhau đưa lên 1 mặt phẳng; Tán = các cuống cùng dài tỏa ra từ 1 điểm!",
+    "images": [
+      {"file": "cqss_28_chum_bong.jpg", "caption": "Hoa tự dạng Chùm và dạng Bông"},
+      {"file": "cqss_18_hoatu_vohan2.jpg", "caption": "Minh họa cụm hoa đơn vô hạn"},
+      {"file": "cqss_35_hoatu_dau.jpg", "caption": "Cụm hoa dạng Đầu (đồng giao / dị giao – họ Cúc)"},
+      {"file": "cqss_41_bongmo.jpg", "caption": "Cụm hoa Bông mo với mo lớn bao bọc"}
+    ],
+    "narration": "Trước hết, Hoa được định nghĩa là cơ quan sinh sản của thực vật Hạt kín, cấu tạo từ những lá biến đổi đặc biệt thực hiện chức năng sinh sản. Về cách sắp xếp hoa trên cành hay hoa tự, hoa có thể mọc riêng lẻ từng chiếc hoặc tụ họp thành cụm hoa. Nhóm cụm hoa quan trọng đầu tiên là cụm hoa đơn vô hạn, trong đó đỉnh trục chính không kết thúc bằng một hoa mà tiếp tục mọc dài ra, khiến các hoa nở dần từ dưới lên trên hoặc từ ngoài vào tâm. Nhóm này gồm tám kiểu cơ bản: Chùm có các hoa mang cuống đính dọc trục chính; Bông giống chùm nhưng hoa không có cuống; Bông đuôi sóc là dạng bông mềm rủ xuống thường gồm hoa đơn tính; Bông mo có trục hoa nạc được bao ngoài bởi một lá bắc to gọi là mo như ở họ Ráy; Buồng là dạng bông mo phân nhánh ở họ Cau dừa; Ngù có các cuống hoa phía dưới dài hơn phía trên để đưa tất cả hoa lên cùng một mặt phẳng; Tán có các cuống hoa dài bằng nhau cùng tỏa ra từ một điểm đầu trục như nan ô; và Đầu có trục cụm hoa phình to thành đế mang nhiều hoa không cuống đặc trưng của họ Cúc, phân thành đầu đồng giao nếu toàn hoa giống nhau và đầu dị giao nếu hoa ngoài khác hoa trong."
+  },
+  {
+    "id": "38",
+    "part": "bai3",
+    "part_label": "BÀI 3: CƠ QUAN SINH SẢN & DANH PHÁP",
+    "toc_title": "4.2. Cụm hoa đơn có hạn (Xim), Cụm hoa kép & Hỗn hợp",
+    "toc_level": 2,
+    "layout": "split",
+    "title": "4.2. Cụm hoa đơn có hạn (Xim), Cụm hoa kép & Hỗn hợp",
+    "bullets": [
+      "Cụm hoa đơn CÓ HẠN (Xim / Cyme): trục chính kết thúc bằng 1 hoa nở sớm nhất (hoa nở từ trên xuống / từ giữa ra ngoài):",
+      "• Xim 1 ngả (trục dưới hoa đầu chỉ mọc 1 nhánh bên): chia thành Xim 1 ngả hình ĐINH ỐC và hình BỌ CẠP (họ Vòi voi).",
+      "• Xim 2 ngả: dưới hoa đầu mọc 2 nhánh đối xứng hai bên.",
+      "• Xim nhiều ngả: dưới hoa đầu mọc từ 3 nhánh trở lên.",
+      "• Xim co: các nhánh rất ngắn khiến hoa tụ sát thành cụm dày (họ Hoa môi).",
+      "Cụm hoa KÉP (2 cấp cùng kiểu): Chùm kép, Tán kép (họ Hoa tán), Ngù kép.",
+      "Cụm hoa HỖN HỢP (kết hợp 2 kiểu khác nhau): Chùm tán (họ Nhân sâm), Ngù đầu (họ Cúc)."
+    ],
+    "exam_tip": "Phân biệt chuẩn: Cụm hoa KÉP là 2 cấp CÙNG kiểu (Tán kép, Chùm kép); Cụm hoa HỖN HỢP là 2 cấp KHÁC kiểu (Chùm tán, Ngù đầu)!",
+    "images": [
+      {"file": "cqss_23_xim.jpg", "caption": "Các dạng cụm hoa có hạn (Xim)"},
+      {"file": "cqss_38_xim_bocap.jpg", "caption": "Xim một ngả hình bọ cạp"},
+      {"file": "cqss_30_tan_kep.jpg", "caption": "Cụm hoa Tán kép (họ Hoa tán)"},
+      {"file": "cqss_26_hoatu_kep.jpg", "caption": "Cụm hoa kép và cụm hoa hỗn hợp"}
+    ],
+    "narration": "Trái với cụm hoa vô hạn là cụm hoa đơn có hạn, hay còn gọi là Xim. Ở cụm hoa Xim, trục chính kết thúc ngay bằng một hoa ở đỉnh và hoa này nở đầu tiên, sau đó sự sinh trưởng tiếp diễn nhờ các nhánh bên mọc phía dưới nên thứ tự nở hoa đi từ trên xuống dưới hoặc từ giữa ra ngoài. Dựa vào số nhánh bên mọc dưới hoa đỉnh, ta có bốn kiểu: Xim một ngả khi chỉ mọc một nhánh bên ở mỗi bậc, nếu nhánh mọc đổi chiều luân phiên tạo xim hình đinh ốc, còn nếu mọc cùng một phía uốn cong tạo xim hình bọ cạp rất điển hình ở họ Vòi voi; Xim hai ngả khi mọc hai nhánh đối xứng hai bên; Xim nhiều ngả khi mọc từ ba nhánh trở lên; và Xim co khi các trục nhánh cực ngắn làm hoa tụ dày thành cụm ở kẽ lá như họ Hoa môi. Khi các cụm hoa đơn tiếp tục phân nhánh bậc hai, nếu cả hai bậc cùng một kiểu thì gọi là cụm hoa kép như Chùm kép, Tán kép hay Ngù kép; còn nếu kết hợp hai kiểu khác nhau gọi là cụm hoa hỗn hợp như Chùm tán ở họ Nhân sâm hay Ngù đầu ở nhiều loài họ Cúc."
+  },
+  {
+    "id": "39",
+    "part": "bai3",
+    "part_label": "BÀI 3: CƠ QUAN SINH SẢN & DANH PHÁP",
+    "toc_title": "4.3. Cấu tạo Hoa: Đế hoa & Đài hoa (Kalyx)",
+    "toc_level": 2,
+    "layout": "split",
+    "title": "4.3. Cấu tạo Hoa: Đế hoa & Đài hoa (Kalyx – K)",
+    "bullets": [
+      "Một hoa đầy đủ gồm 4 phần: Đế hoa, Bao hoa (Đài + Tràng), Bộ nhị và Bộ nhụy.",
+      "1. Đế hoa: Bộ phận nâng đỡ mà tất cả các bộ phận còn lại của hoa đính lên.",
+      "   • Các hình dạng đế hoa: Hình ĐĨA, Hình CHÉN (Hoa hồng, Kim anh), Hình NÓN (Ngọc lan, Hoàng liên), Hình BÁN CẦU.",
+      "2. Đài hoa (Kalyx – ký hiệu K): Vòng ngoài cùng của bao hoa, bảo vệ hoa khi còn là nụ (gồm các lá đài / cánh đài).",
+      "   • Các kiểu hình thái đài hoa: Đài rời đều, Đài hàn liền hình ống, Đài chính và đài phụ (họ Bông), Đài hình môi, Đài biến đổi thành MÀO LÔNG (họ Cúc – giúp phát tán quả), Đài ĐỒNG TRƯỞNG (lớn theo quả – Thù lù)."
+    ],
+    "exam_tip": "Ví dụ hay ra thi: Đế hoa hình CHÉN (Hoa hồng, Kim anh), hình NÓN (Ngọc lan, Hoàng liên); Đài biến thành MÀO LÔNG (họ Cúc); Đài ĐỒNG TRƯỞNG phát triển bao lấy quả.",
+    "images": [
+      {"file": "cqss_54_dehoa.jpg", "caption": "Các hình dạng đế hoa ở thực vật"},
+      {"file": "cqss_61_baohoa.jpg", "caption": "Bao hoa gồm đài hoa và tràng hoa"},
+      {"file": "cqss_62_daihoa.jpg", "caption": "Cấu trúc vòng đài hoa bảo vệ nụ hoa"},
+      {"file": "cqss_63_cacdang_dai.jpg", "caption": "6 dạng hình thái tiêu biểu của đài hoa"}
+    ],
+    "narration": "Chuyển sang cấu tạo của một hoa đơn lẻ. Một hoa đầy đủ gồm bốn bộ phận gắn trên đầu cuống hoa: đế hoa, bao hoa gồm đài và tràng, bộ nhị và bộ nhụy. Đầu tiên là đế hoa, tức phần đầu cuống phình lên để các bộ phận khác của hoa đính vào. Đế hoa có bốn dạng hình thái cần ghi nhớ: hình đĩa phẳng, hình chén lõm gặp ở Hoa hồng và Kim anh, hình nón nhô cao gặp ở Ngọc lan và Hoàng liên, và hình bán cầu. Tiếp theo là bao hoa, bắt đầu bằng vòng ngoài cùng là đài hoa, ký hiệu chữ K viết tắt từ Kalyx. Đài hoa thường có màu xanh lục, gồm các lá đài có nhiệm vụ bảo vệ các bộ phận non bên trong khi hoa còn ở trạng thái nụ. Quan sát hình các kiểu đài hoa bên phải, ta thấy sáu dạng điển hình: đài rời đều, đài hàn liền thành hình ống, hoa có cả đài chính lẫn vòng đài phụ bên ngoài như ở họ Bông, đài không đều hình môi, đài biến đổi thành chùm mào lông ở họ Cúc giúp quả bế bay theo gió, và đài đồng trưởng không rụng mà tiếp tục phát triển lớn lên bao bọc lấy quả như ở cây Thù lù."
+  },
+  {
+    "id": "40",
+    "part": "bai3",
+    "part_label": "BÀI 3: CƠ QUAN SINH SẢN & DANH PHÁP",
+    "toc_title": "4.4. Tràng hoa (Corolla): Phân loại 4 nhóm tràng",
+    "toc_level": 2,
+    "layout": "table",
+    "title": "4.4. Tràng hoa (Corolla – C) & Phân loại 4 nhóm tràng",
+    "subtitle": "Nằm phía trong đài hoa, màu sặc sỡ để bảo vệ và quyến rũ côn trùng; mỗi cánh hoa gồm PHIẾN và MÓNG",
+    "table": {
+      "headers": ["Nhóm đối xứng", "Kiểu gắn kết", "Các dạng tràng hoa điển hình"],
+      "rows": [
+        ["Tràng hoa ĐỀU", "Rời (cánh rời)", "Hình hoa hồng  •  Hình cẩm chướng  •  Hình chữ thập (họ Cải)"],
+        ["Tràng hoa ĐỀU", "Liền / Dính (cánh hợp)", "Hình bánh xe  •  Hình chuông  •  Hình phễu  •  Hình đinh  •  Hình ống"],
+        ["Tràng KHÔNG ĐỀU", "Rời (cánh rời)", "Hình lan (họ Lan)  •  Hình bướm (họ Đậu: 1 cánh cờ, 2 cánh bên, 2 cánh thìa)"],
+        ["Tràng KHÔNG ĐỀU", "Liền / Dính (cánh hợp)", "Hình môi (họ Hoa môi)  •  Hình lưỡi nhỏ (họ Cúc)  •  Hình mặt nạ"]
+      ]
+    },
+    "exam_tip": "Phân biệt rõ cánh rời hay cánh dính: Hình bướm & Hình lan là KHÔNG ĐỀU RỜI; còn Hình môi, Lưỡi nhỏ, Mặt nạ là KHÔNG ĐỀU LIỀN!",
+    "images": [
+      {"file": "cqss_70_tranghoa.jpg", "caption": "Cấu tạo tràng hoa gồm phiến và móng"},
+      {"file": "cqss_78_phanloai_trang.jpg", "caption": "Sơ đồ phân loại các kiểu tràng hoa đều và không đều"},
+      {"file": "cqss_80_dang_canhhoa.jpg", "caption": "Các dạng cánh hoa biến đổi"}
+    ],
+    "narration": "Nằm phía trong vòng đài là tràng hoa, ký hiệu chữ C viết tắt từ Corolla. Tràng hoa thường mang màu sắc rực rỡ và mùi hương để bảo vệ nhị nhụy đồng thời thu hút côn trùng đến thụ phấn. Mỗi cánh hoa điển hình gồm hai phần: phần rộng phía trên là phiến và phần hẹp phía dưới đính vào đế hoa là móng. Khi phân loại tràng hoa, người ta kết hợp hai tiêu chí là tính đối xứng đều hay không đều và trạng thái cánh rời hay hàn liền, tạo thành bốn nhóm cực kỳ gọn gàng như trên bảng. Thứ nhất, tràng đều rời gồm ba dạng: hình hoa hồng, hình cẩm chướng và hình chữ thập đặc trưng của họ Cải. Thứ hai, tràng đều liền gồm năm dạng: hình bánh xe, hình chuông, hình phễu, hình đinh và hình ống. Thứ ba, tràng không đều rời gồm hai dạng nổi tiếng: hình lan ở họ Phong lan và hình bướm ở phân họ Đậu. Và thứ tư, tràng không đều liền gồm ba dạng: hình môi đặc trưng của họ Hoa môi, hình lưỡi nhỏ ở hoa vòng ngoài của họ Cúc, và hình mặt nạ. Hãy nhớ kỹ nhóm nào rời và nhóm nào dính vì đây là câu hỏi phân loại rất hay xuất hiện trong đề trắc nghiệm."
+  },
+  {
+    "id": "41",
+    "part": "bai3",
+    "part_label": "BÀI 3: CƠ QUAN SINH SẢN & DANH PHÁP",
+    "toc_title": "4.5. Tiền khai hoa (7 kiểu sắp xếp bao hoa trong nụ)",
+    "toc_level": 2,
+    "layout": "split",
+    "title": "4.5. Tiền khai hoa (Cách sắp xếp bao hoa ở trạng thái nụ)",
+    "bullets": [
+      "Tiền khai hoa là cách sắp xếp tương đối giữa các lá đài hoặc các cánh hoa khi hoa còn ở trạng thái nụ.",
+      "7 kiểu tiền khai hoa chính theo sơ đồ bài giảng:",
+      "1. Xoắn ốc (A): các bộ phận xếp theo đường xoắn ốc (cổ sơ – họ Ngọc lan).",
+      "2. Van (B, C, D): mép các cánh chạm sát nhau không chồng lên nhau (van phẳng, van nếp vào, van nếp ra).",
+      "3. Vặn (E): mỗi cánh đều có 1 mép phủ ngoài cánh kế bên và 1 mép bị cánh kia phủ (họ Trúc đào, họ Bông).",
+      "4. Lợp (F): 1 cánh hoàn toàn ngoài, 1 cánh hoàn toàn trong, các cánh còn lại nửa ngoài nửa trong.",
+      "5. Năm điểm (G): 2 cánh hoàn toàn ngoài, 2 cánh hoàn toàn trong, 1 cánh nửa ngoài nửa trong.",
+      "6. Cờ (H – họ Đậu: cánh cờ lớn nhất phủ ngoài cùng)  •  7. Thìa (I – phân họ Vang: cánh cờ nằm trong cùng)."
+    ],
+    "exam_tip": "Cặp cực kỳ hay hỏi phân biệt họ Đậu (Fabaceae): Tiền khai CỜ (phân họ Đậu – cánh cờ phủ NGOÀI) ≠ Tiền khai THÌA (phân họ Vang – cánh cờ nằm TRONG)!",
+    "images": [
+      {"file": "cqss_81_tienkhaihoa.jpg", "caption": "Sơ đồ đầy đủ các kiểu tiền khai hoa: A. Xoắn ốc; B-D. Van; E. Vặn; F. Lợp; G. Năm điểm; H. Cờ; I. Thìa"},
+      {"file": "cqss_82_tienkhai2.jpg", "caption": "Minh họa trực quan cách xếp mép cánh hoa trong nụ"}
+    ],
+    "narration": "Một tiêu chuẩn phân loại thực vật cực kỳ sắc bén nằm ở phần bao hoa chính là tiền khai hoa, tức cách sắp xếp tương đối giữa mép các lá đài hoặc cánh hoa khi hoa còn là nụ. Quan sát kỹ sơ đồ từ A đến I trên hình, chúng ta có bảy kiểu tiền khai hoa cốt lõi. Kiểu A là tiền khai xoắn ốc, các mảnh bao hoa xếp theo đường xoắn từ ngoài vào trong như ở họ Ngọc lan. Kiểu B, C, D là tiền khai van, trong đó mép các mảnh chỉ chạm khít nhau mà hoàn toàn không chồng lên nhau. Kiểu E là tiền khai vặn, cực kỳ đẹp mắt ở họ Trúc đào và họ Bông, khi mỗi cánh hoa đều có một mép phủ lên cánh bên này và một mép bị cánh bên kia phủ lên. Kiểu F là tiền khai lợp, gồm một cánh nằm hoàn toàn ở ngoài, một cánh nằm hoàn toàn ở trong và các cánh còn lại một mép ngoài một mép trong. Kiểu G là tiền khai năm điểm ở hoa mẫu năm, gồm đúng hai cánh hoàn toàn ngoài, hai cánh hoàn toàn trong và một cánh nửa ngoài nửa trong. Cuối cùng là cặp tiền khai Cờ và Thìa rất hay dùng phân biệt các phân họ của họ Đậu: ở tiền khai cờ, cánh cờ lớn nằm phủ hoàn toàn bên ngoài, còn ở tiền khai thìa thì cánh cờ lại nằm thụt hoàn toàn vào trong cùng."
+  },
+  {
+    "id": "42",
+    "part": "bai3",
+    "part_label": "BÀI 3: CƠ QUAN SINH SẢN & DANH PHÁP",
+    "toc_title": "4.6. Bộ nhị (Androeceum) & Bộ nhụy (Vị trí bầu)",
+    "toc_level": 2,
+    "layout": "split",
+    "title": "4.6. Bộ nhị (A) & Bộ nhụy (G – Vị trí tương đối của bầu)",
+    "bullets": [
+      "1. Bộ nhị (Androeceum – A): Cơ quan sinh sản đực, nằm bên trong vòng cánh hoa.",
+      "   • Chỉ nhị: mảnh, dài, tròn; gắn vào bao phấn kiểu ĐÍNH GỐC hoặc ĐÍNH LƯNG.",
+      "   • Bao phấn: hình thận, dài hoặc tròn; gồm 2 ô phấn chứa hạt phấn, nối với nhau bởi TRUNG ĐỚI (chung đới).",
+      "2. Bộ nhụy (Gynoeceum – G): Cơ quan sinh sản cái, mỗi nhụy gồm 3 phần: Bầu nhụy, Vòi nhụy, Núm nhụy.",
+      "   • Vị trí tương đối của bầu so với đế hoa và bao hoa:",
+      "     – Bầu TRÊN (thượng – A): VD Cà chua (bầu nằm hoàn toàn trên đế hoa, không dính đế).",
+      "     – Bầu GIỮA (trung – B): VD Mướp rừng (một nửa bầu chìm và dính vào đế hoa).",
+      "     – Bầu DƯỚI (hạ – C): VD Bí, Mướp (toàn bộ bầu chìm sâu và hàn liền với đế hoa hình chén)."
+    ],
+    "exam_tip": "Nhớ chính xác ví dụ vị trí bầu của thầy Triết: Bầu trên = Cà chua; Bầu giữa = Mướp rừng; Bầu dưới = Bí, Mướp! Và nhớ 3 phần nhị: Chỉ nhị – Bao phấn (2 ô) – Trung đới.",
+    "images": [
+      {"file": "cqss_91_bonhi.jpg", "caption": "Cấu tạo Bộ nhị và các kiểu đính chỉ nhị"},
+      {"file": "cqss_93_vitri_bau.jpg", "caption": "Vị trí tương đối của bầu nhụy: A. Bầu trên (Cà chua); B. Bầu giữa (Mướp rừng); C. Bầu dưới (Bí, Mướp)"},
+      {"file": "cqss_95_bau_nhuy.jpg", "caption": "Cấu tạo bầu nhụy, vòi nhụy và núm nhụy"}
+    ],
+    "narration": "Đi sâu vào hai vòng sinh sản thiết yếu nằm ở trung tâm hoa là bộ nhị và bộ nhụy. Bộ nhị ký hiệu là A, viết tắt từ Androeceum, là cơ quan sinh sản đực nằm ngay phía trong vòng cánh hoa. Một nhị điển hình gồm ba phần: chỉ nhị mảnh dài có thể gắn vào bao phấn theo kiểu đính gốc hoặc đính lưng; bao phấn hình thận, dài hay tròn gồm hai ô phấn chứa đầy hạt phấn; và phần mô nằm giữa nối liền hai ô phấn gọi là trung đới hay chung đới. Ở chính tâm hoa là bộ nhụy ký hiệu chữ G, viết tắt từ Gynoeceum, gồm bầu nhụy ở dưới chứa các noãn, vòi nhụy ở giữa và núm nhụy ở đầu để tiếp nhận hạt phấn. Một đặc điểm tối quan trọng khi định loại hoa là xác định vị trí tương đối của bầu nhụy trên lát cắt dọc. Nếu bầu nằm hoàn toàn phía trên chỗ đính của đài, tràng và nhị, gọi là bầu trên hay bầu thượng, ví dụ ở Cà chua; nếu phần dưới bầu dính một nửa vào đế hoa lõm gọi là bầu giữa hay bầu trung, ví dụ ở Mướp rừng; còn nếu toàn bộ bầu chìm sâu và hàn liền chặt vào đế hoa hình ống hay hình chén để bao hoa mọc từ đỉnh bầu lên thì gọi là bầu dưới hay bầu hạ, ví dụ điển hình ở cây Bí và cây Mướp."
+  },
+  {
+    "id": "43",
+    "part": "bai3",
+    "part_label": "BÀI 3: CƠ QUAN SINH SẢN & DANH PHÁP",
+    "toc_title": "4.7. Các kiểu đính noãn (P1): Nhóm đính noãn lá",
+    "toc_level": 2,
+    "layout": "split",
+    "title": "4.7. Các kiểu đính noãn (1): Nhóm đính noãn lá",
+    "bullets": [
+      "Nhóm đính noãn LÁ: Noãn gắn trực tiếp trên phần của lá noãn (mép hoặc bề mặt lá noãn):",
+      "1. Đính noãn MÉP (Marginal): Bầu 1 ô do 1 lá noãn (hoặc nhiều lá noãn rời); noãn đính dọc đường mép hàn bụng của lá noãn (VD: Họ Đậu – Fabaceae, họ Mao lương).",
+      "2. Đính noãn BÊN / VÁCH (Parietal – Trắc mô): Nhiều lá noãn hợp thành bầu 1 ô (đôi khi có vách giả); noãn đính trên thành trong của bầu tại mép hàn (VD: Họ Cải, họ Thuốc phiện, họ Bầu bí – trắc mô đặc biệt).",
+      "3. Đính noãn TRUNG TRỤ (Axile – rất phổ biến ở Hạt kín): Nhiều lá noãn hợp, bầu nhiều ô (≥ 2 ô) có vách ngăn hoàn chỉnh; noãn đính ở góc trong tại trục giữa (VD: Họ Cam, họ Cà, họ Bông).",
+      "4. Đính noãn PHIẾN (Bề mặt) & Đính noãn GIỮA: Noãn phủ rải rác khắp bề mặt trong của vách lá noãn (VD: Họ Súng, họ Hoàng liên gai)."
+    ],
+    "exam_tip": "Phân biệt 2 kiểu siêu dễ nhầm: Bầu NHIỀU Ô có vách ngăn nối trục ra thành = Đính noãn TRUNG TRỤ (Cam, Cà, Bông); Bầu 1 Ô, noãn dính dọc thành bầu = Đính noãn BÊN / TRẮC MÔ (Bầu bí, Cải, Thuốc phiện).",
+    "images": [
+      {"file": "cqss_97_dinhnoan1.jpg", "caption": "Cơ chế cuộn lá noãn tạo các kiểu đính noãn mép, bên và trung trụ"},
+      {"file": "cqss_98_dinhnoan2.jpg", "caption": "Sơ đồ cắt ngang bầu ở các kiểu đính noãn lá"},
+      {"file": "cqss_104_dinhnoan3.jpg", "caption": "Ảnh thực tế lát cắt ngang bầu nhụy"}
+    ],
+    "narration": "Cách đính noãn là phần được thầy Triết đánh dấu sao trọng tâm trong bài giảng, vì hầu như mọi đề thi lý thuyết và thực hành phân tích hoa đều có câu hỏi về phần này. Các kiểu đính noãn được phân thành hai nhóm lớn dựa trên nguồn gốc nơi gắn noãn là nhóm đính noãn lá và nhóm đính noãn thân. Ở trang này chúng ta xét kỹ nhóm đính noãn lá, khi noãn đính trực tiếp lên lá noãn. Đầu tiên là đính noãn mép: bầu chỉ có một ô cấu tạo từ một lá noãn hoặc nhiều lá noãn rời, giá noãn chạy thành gờ dọc theo đường mép khép bụng của lá noãn, cực kỳ dễ thấy khi bạn tách một quả Đậu Hà Lan thuộc họ Đậu. Thứ hai là đính noãn bên hay đính noãn vách, còn gọi là đính noãn trắc mô: nhiều lá noãn hợp lại tạo thành bầu một ô, các noãn đính ngay trên thành trong của bầu tại vị trí mép các lá noãn liền kề hàn vào nhau; điển hình ở họ Thuốc phiện, họ Cải có thêm vách giả và đính noãn trắc mô đặc biệt ở họ Bầu bí. Thứ ba là kiểu phổ biến nhất ở thực vật hạt kín: đính noãn trung trụ, gồm nhiều lá noãn hợp tạo bầu nhiều ô từ hai ô trở lên với các vách ngăn hoàn chỉnh; mép lá noãn cuộn vào tâm tạo thành cột trục giữa và noãn đính ở góc trong của mỗi ô như khi bạn cắt ngang quả Cam, quả Cà chua hay quả họ Bông. Cuối cùng là đính noãn phiến hay bề mặt, khi noãn mọc rải rác khắp bề mặt trong của vách lá noãn như ở họ Súng."
+  },
+  {
+    "id": "44",
+    "part": "bai3",
+    "part_label": "BÀI 3: CƠ QUAN SINH SẢN & DANH PHÁP",
+    "toc_title": "4.8. Nhóm đính noãn thân & Bảng so sánh 7 kiểu đính noãn",
+    "toc_level": 2,
+    "layout": "table",
+    "title": "4.8. Nhóm đính noãn thân & Bảng tổng hợp 7 kiểu Đính noãn",
+    "subtitle": "Nhóm đính noãn thân: Noãn gắn trên phần có nguồn gốc từ trục / đế hoa (Trung tâm, Gốc, Nóc)",
+    "table": {
+      "headers": ["Kiểu đính noãn", "Số ô & Cấu trúc bầu", "Vị trí đính noãn", "Họ đại diện điển hình"],
+      "rows": [
+        ["1. Mép (Marginal)", "1 lá noãn; bầu 1 ô", "Đường hàn mép bụng lá noãn", "Họ Đậu (Fabaceae), Mao lương"],
+        ["2. Vách / Bên (Parietal)", "Nhiều lá noãn hợp; bầu 1 ô", "Thành trong bầu tại mép hàn", "Thuốc phiện, Bầu bí, Cải"],
+        ["3. Trung trụ (Axile)", "Nhiều lá noãn hợp; bầu NHIỀU ô", "Trục giữa, CÓ vách ngăn hoàn chỉnh", "Họ Cam, họ Cà, họ Bông"],
+        ["4. Trung tâm (Free-central)", "Bầu 1 ô, trục hoa kéo dài", "Quanh cột trụ tự do, KHÔNG vách ngăn", "Họ Cẩm chướng, họ Anh thảo"],
+        ["5. Gốc / Đáy (Basal)", "Bầu 1 ô", "Thường 1 noãn mọc đứng từ đáy bầu", "Họ Cúc, họ Lúa, họ Rau răm"],
+        ["6. Nóc / Đỉnh (Apical)", "Bầu 1 ô", "Thường 1 noãn treo rủ từ đỉnh bầu", "Họ Hoa tán, Dâu tằm, Bàng"],
+        ["7. Phiến (Bề mặt)", "Bầu nhiều ô", "Rải rác khắp bề mặt vách lá noãn", "Họ Súng, Hoàng liên gai"]
+      ]
+    },
+    "exam_tip": "Bẫy kinh điển nhất môn Thực vật Dược: Đính noãn TRUNG TRỤ (bầu nhiều ô, CÓ vách ngăn) ≠ Đính noãn TRUNG TÂM (bầu 1 ô, KHÔNG vách ngăn, cột trụ tự do ở giữa – họ Cẩm chướng)!",
+    "images": [
+      {"file": "cqss_120_sosanh_dinhnoan.jpg", "caption": "Sơ đồ trực quan so sánh tất cả các kiểu đính noãn"}
+    ],
+    "narration": "Bây giờ chúng ta xem tiếp nhóm đính noãn thân, nơi noãn gắn trên phần có nguồn gốc từ trục hoặc đế hoa, rồi ghép chung thành bảng đối chiếu bảy kiểu đính noãn hoàn chỉnh. Thứ nhất trong nhóm đính noãn thân là đính noãn trung tâm hay Free-central: bầu chỉ có một ô, trục đế hoa mọc dài lên tạo thành một cột trụ tự do đứng giữa khoang bầu và nhiều noãn đính xung quanh cột này mà hoàn toàn không có vách ngăn ngang nối ra thành bầu; điển hình ở họ Cẩm chướng và họ Anh thảo. Hãy đặc biệt chú ý phân biệt đính noãn trung tâm một ô không vách ngăn này với đính noãn trung trụ nhiều ô có vách ngăn hoàn chỉnh vừa học ở trang trước! Kiểu thứ hai là đính noãn gốc hay đính noãn đáy: bầu một ô, thường chỉ có một noãn duy nhất đính mọc thẳng đứng từ ngay đáy bầu nối liền đế hoa, rất đặc trưng cho họ Cúc, họ Lúa và họ Rau răm. Kiểu thứ ba là đính noãn nóc hay đính noãn đỉnh: bầu một ô, thường có một noãn treo rủ xuống từ đỉnh trần khoang bầu, gặp điển hình ở họ Hoa tán, họ Dâu tằm và họ Bàng. Bạn hãy dừng hình ở bảng này vài giây để thuộc trọn bảy kiểu đính noãn kèm họ đại diện của từng kiểu."
+  },
+  {
+    "id": "45",
+    "part": "bai3",
+    "part_label": "BÀI 3: CƠ QUAN SINH SẢN & DANH PHÁP",
+    "toc_title": "4.9. Cấu tạo Noãn, Hoa thức, Hoa đồ & 6 bước phân tích hoa",
+    "toc_level": 2,
+    "layout": "split",
+    "title": "4.9. Noãn – Hoa thức – Hoa đồ & 6 bước phân tích hoa",
+    "bullets": [
+      "Cấu tạo Noãn: Cuống noãn, rốn, hợp điểm, vỏ ngoài/vỏ trong, lỗ noãn, noãn tâm và túi phôi (TB trứng, 2 trợ bào, 3 TB đối cực, nhân dinh dưỡng cấp 2).",
+      "Các dạng noãn: Noãn thẳng, Noãn đảo, Noãn cong, Noãn bán đảo, Noãn cuộn.",
+      "Hoa thức (công thức hoa): tóm tắt hoa bằng ký hiệu: * (đều), ↑ (không đều), ⚥ (lưỡng tính), K (Đài), C (Tràng), P (Bao hoa đơn), A (Nhị), G (Nhụy).",
+      "6 bước phân tích hoa: (1) Xác định & vẽ sơ đồ cụm hoa → (2) Vẽ 1 hoa nguyên vẹn → (3) Tách từng bộ phận, cắt dọc hoa, cắt ngang bầu → (4) Viết hoa thức → (5) Vẽ hoa đồ → (6) Tóm tắt đặc điểm cây.",
+      "Ứng dụng của Hoa: Phân loại thực vật; Mỹ phẩm (Hoàng lan, Ngọc lan tây); Làm thuốc (Hoa Hòe, Hoa Kim ngân)."
+    ],
+    "exam_tip": "Nhớ đúng 5 chữ cái trong Hoa thức: K = Đài (Kalyx), C = Tràng (Corolla), P = Bao hoa đơn (Perigonium), A = Nhị (Androeceum), G = Nhụy (Gynoeceum).",
+    "images": [
+      {"file": "cqss_122_cautao_noan.jpg", "caption": "Cấu tạo giải phẫu noãn và các dạng noãn (thẳng, đảo, cong, bán đảo, cuộn)"},
+      {"file": "cqss_123_hoado.jpg", "caption": "Sơ đồ hoa (Hoa đồ) biểu diễn vị trí và tiền khai hoa"},
+      {"file": "cqss_125_thuphan.jpg", "caption": "Quá trình thụ phấn và thụ tinh kép ở thực vật Hạt kín"}
+    ],
+    "narration": "Bên trong bầu nhụy là các noãn. Một noãn gồm cuống noãn có bó dẫn, hợp điểm, lớp vỏ noãn bao bọc chừa lại lỗ noãn, bên trong là noãn tâm chứa túi phôi mang tế bào trứng, hai trợ bào, ba tế bào đối cực và nhân dinh dưỡng cấp hai. Tùy góc uốn của thân noãn so với cuống, ta có noãn thẳng, noãn đảo, noãn bán đảo, noãn cong và noãn cuộn. Để tóm tắt khoa học toàn bộ đặc điểm một bông hoa, các nhà thực vật dùng Hoa thức và Hoa đồ. Trong hoa thức, năm chữ cái latin bắt buộc thuộc là K chỉ Đài hoa Kalyx, C chỉ Tràng hoa Corolla, P chỉ Bao hoa đơn chưa phân hóa đài tràng Perigonium, A chỉ Bộ nhị Androeceum và G chỉ Bộ nhụy Gynoeceum, đi kèm ký hiệu hoa đều, hoa không đều và giới tính. Còn Hoa đồ là hình chiếu phẳng của các vòng hoa lên mặt phẳng ngang giúp thấy rõ cả tiền khai hoa lẫn kiểu đính noãn. Khi thực tập phân tích một mẫu hoa, bạn làm lần lượt đúng sáu bước: xác định cụm hoa, vẽ hoa nguyên vẹn, tách các bộ phận rồi cắt dọc hoa và cắt ngang bầu, viết hoa thức, vẽ hoa đồ và cuối cùng tóm tắt đặc điểm cây. Trong dược học, nhiều loài hoa là dược liệu nổi tiếng như Hoa Hòe giàu rutin hay Hoa Kim ngân thanh nhiệt giải độc, còn Hoàng lan và Ngọc lan tây cung cấp tinh dầu cho mỹ phẩm."
+  },
+  {
+    "id": "46",
+    "part": "bai3",
+    "part_label": "BÀI 3: CƠ QUAN SINH SẢN & DANH PHÁP",
+    "toc_title": "5.1. Quả: Cấu tạo 3 lớp vỏ, Quả thật/giả & Quả thịt",
+    "toc_level": 2,
+    "layout": "split",
+    "title": "5.1. Quả: Cấu tạo – Quả thật/giả & Quả đơn (Quả thịt)",
+    "bullets": [
+      "Cấu tạo Quả gồm Hạt và Vỏ quả 3 lớp: Vỏ quả ngoài (có thể có cánh, gai, lông dính), Vỏ quả giữa (mọng hoặc khô), Vỏ quả trong (hạch cứng, lông, ô).",
+      "Các bộ phận phụ của quả: Cuống quả, Đế quả, Lá bắc, Đài quả.",
+      "Phân biệt: Quả THẬT (chỉ tạo từ bầu nhụy) ≠ Quả GIẢ (tạo từ bầu nhụy + phần khác như đế hoa, lá bắc, bao hoa).",
+      "Phân loại 3 nhóm quả chính: Quả ĐƠN, Quả TỤ và Quả KÉP.",
+      "Quả đơn loại QUẢ THỊT (vỏ quả chín mọng nước):",
+      "• Quả MỌNG: toàn bộ vỏ quả mọng nước (Nho, Cà chua), gồm 2 dạng đặc biệt là Quả loại CAM (có múi chứa lông mọng) và Quả loại BÍ.",
+      "• Quả HẠCH: quả thịt nhưng vỏ quả trong hóa gỗ cứng tạo thành HẠCH (Xoài, Đào, Dừa, Mận)."
+    ],
+    "exam_tip": "Phân biệt Quả mọng và Quả hạch: Cả hai đều thuộc Quả thịt, nhưng Quả hạch có VỎ QUẢ TRONG HÓA GỖ CỨNG bọc lấy hạt!",
+    "images": [
+      {"file": "cqss_130_cacphan_qua.jpg", "caption": "Các bộ phận của quả: cuống quả, đế quả, đài quả, vỏ quả"},
+      {"file": "cqss_135_loaiqua.jpg", "caption": "3 nhóm quả lớn: Quả đơn, Quả tụ, Quả kép"},
+      {"file": "cqss_153_quacam.jpg", "caption": "Quả mọng loại cam"},
+      {"file": "cqss_154_quabi.jpg", "caption": "Quả mọng loại bí"}
+    ],
+    "narration": "Sau khi thụ tinh, bầu nhụy phát triển thành Quả và noãn biến đổi thành Hạt. Cấu tạo một quả gồm hạt nằm trong và lớp vỏ quả chia ba tầng: vỏ quả ngoài có thể mang cánh, gai hay lông dính hỗ trợ phát tán; vỏ quả giữa có thể mọng nước hoặc khô cứng; và vỏ quả trong có thể hóa gỗ thành hạch cứng, mang lông mọng nước hay tạo vách ô. Bên cạnh đó quả còn có các bộ phận phụ như cuống quả, đế quả, lá bắc và đài quả. Một phân biệt cơ bản là quả thật chỉ phát triển từ bầu nhụy, còn quả giả có sự tham gia cấu tạo của các phần khác ngoài bầu như đế hoa, lá bắc hay bao hoa. Dựa vào nguồn gốc hoa và lá noãn, quả chia ba nhóm lớn là quả đơn, quả tụ và quả kép. Trước hết, quả đơn sinh ra từ một hoa có một lá noãn hoặc nhiều lá noãn dính nhau, chia làm quả thịt và quả khô. Trong nhóm quả thịt, ta có quả mọng với toàn bộ vỏ quả mọng nước như Nho, Cà chua, cùng hai biến thể đặc biệt là quả loại cam có các múi chứa túi lông mọng nước và quả loại bí có vỏ ngoài cứng; còn quả hạch là quả thịt có lớp vỏ quả trong hóa gỗ cực cứng tạo thành hạch bao bọc lấy hạt như ở Xoài, Đào hay Dừa."
+  },
+  {
+    "id": "47",
+    "part": "bai3",
+    "part_label": "BÀI 3: CƠ QUAN SINH SẢN & DANH PHÁP",
+    "toc_title": "5.2. Quả đơn loại Quả khô: Không tự mở & Tự mở",
+    "toc_level": 2,
+    "layout": "split",
+    "title": "5.2. Quả đơn loại Quả khô: Không tự mở & Tự mở",
+    "bullets": [
+      "1. Quả khô KHÔNG TỰ MỞ (vỏ khô, chín không nứt giải phóng hạt):",
+      "   • Quả Đóng / Quả Bế: vỏ quả KHÔNG dính vào vỏ hạt (họ Cúc – Hướng dương).",
+      "   • Quả Thóc / Dĩnh quả: vỏ quả DÍNH CHẶT vào vỏ hạt (họ Lúa – Lúa, Ngô).",
+      "   • Dực quả: vỏ quả kéo dài thành cánh giúp bay theo gió (họ Dầu, Chò).",
+      "2. Quả khô TỰ MỞ (khi chín tự nứt tung giải phóng hạt):",
+      "   • Quả ĐẠI: 1 lá noãn, nứt theo 1 ĐƯỜNG (đường mép bụng).",
+      "   • Quả ĐẬU: 1 lá noãn, nứt theo 2 ĐƯỜNG (đường mép và lằn lưng – họ Đậu).",
+      "   • Quả CẢI: 2 lá noãn có vách giả, nứt 4 đường dọc (họ Cải).",
+      "   • Quả HỘP: nứt ngang tròn như mở nắp hộp (Mã đề, Rau sam).",
+      "   • Quả NANG: nhiều kiểu nứt – cắt vách, chẻ ô, hủy vách, hỗn hợp, nứt răng, nứt lỗ (Thuốc phiện)."
+    ],
+    "exam_tip": "Phân biệt siêu dễ ra thi: Quả BẾ (vỏ quả KHÔNG dính vỏ hạt – họ Cúc) ≠ DĨNH QUẢ (vỏ quả DÍNH vỏ hạt – họ Lúa); Quả ĐẠI (nứt 1 đường mép) ≠ Quả ĐẬU (nứt 2 đường mép & lưng)!",
+    "images": [
+      {"file": "cqss_137_quakho_tumo1.jpg", "caption": "Sơ đồ các kiểu Quả khô tự mở: Đại, Đậu, Cải, Hộp, Nang"},
+      {"file": "cqss_138_quakho_tumo2.jpg", "caption": "Các kiểu nứt của Quả nang (cắt vách, chẻ ô, hủy vách, nứt lỗ, nứt răng)"},
+      {"file": "cqss_139_quadon.jpg", "caption": "Tổng hợp hình thái các loại quả đơn"}
+    ],
+    "narration": "Nhánh thứ hai của quả đơn là quả khô, khi chín vỏ quả khô cứng lại, tiếp tục chia làm hai nhóm là quả khô không tự mở và quả khô tự mở. Ở nhóm quả khô không tự mở, bạn cần thuộc ba kiểu chuẩn: quả đóng hay quả bế có vỏ quả không dính vào vỏ hạt như ở hạt hướng dương họ Cúc; quả thóc hay dĩnh quả có vỏ quả dính chặt vào vỏ hạt thành một khối như hạt lúa và ngô thuộc họ Lúa; và dực quả có vỏ quả kéo dài thành cánh mỏng để phát tán nhờ gió. Sang nhóm quả khô tự mở khi chín vỏ nứt ra để phát tán hạt, có năm kiểu kinh điển: quả đại cấu tạo từ một lá noãn và khi chín chỉ nứt dọc theo một đường duy nhất là đường mép; quả đậu cũng từ một lá noãn nhưng nứt theo cả hai đường là đường mép và đường sống lưng tách làm hai mảnh; quả cải cấu tạo từ hai lá noãn có vách giả ở giữa nứt theo bốn đường dọc; quả hộp nứt một đường vòng ngang tách phần trên như chiếc nắp hộp; và đa dạng nhất là quả nang gồm sáu kiểu nứt là nang cắt vách, nang chẻ ô, nang hủy vách, nang hỗn hợp, nang nứt răng và nang nứt lỗ như ở quả cây Thuốc phiện."
+  },
+  {
+    "id": "48",
+    "part": "bai3",
+    "part_label": "BÀI 3: CƠ QUAN SINH SẢN & DANH PHÁP",
+    "toc_title": "5.3. Quả tụ, Quả kép & Ứng dụng làm thuốc của Quả",
+    "toc_level": 2,
+    "layout": "split",
+    "title": "5.3. Quả tụ – Quả kép & Ứng dụng dược liệu của Quả",
+    "bullets": [
+      "1. Quả TỤ: Sinh ra từ MỘT HOA có nhiều lá noãn RỜI nhau; mỗi lá noãn tạo thành 1 quả riêng.",
+      "   • Ví dụ chuẩn: Hồi (quả tụ đại – 8 cánh sao), Dâu tây (quả tụ đóng trên đế hoa phồng), Vú dê (họ Na – Annonaceae).",
+      "2. Quả KÉP (Quả phức): Sinh ra từ NHIỀU HOA (cả một cụm hoa) hợp lại thành một khối quả chung.",
+      "   • Ví dụ chuẩn: Dâu tằm (Morus alba), Dứa / Thơm (Ananas comosus), Sung (Ficus racemosa).",
+      "3. Ứng dụng làm thuốc tiêu biểu của Quả (Slide 73):",
+      "   • Chỉ thực, Chỉ xác (Citrus aurantium) – quả non & quả gần chín họ Cam.",
+      "   • Sơn tra / Táo mèo (Malus doumeri) – kích thích tiêu hóa.",
+      "   • Ké đầu ngựa (Xanthium inaequilaterum) – trị viêm mũi dị ứng, mụn nhọt.",
+      "   • Thảo quả (Amomum aromaticum) – gia vị và vị thuốc ôn trung tán hàn."
+    ],
+    "exam_tip": "Phân biệt nguồn gốc trong 3 giây: Quả ĐƠN = 1 hoa, lá noãn dính; Quả TỤ = 1 hoa, nhiều lá noãn RỜI (Hồi, Dâu tây); Quả KÉP = NHIỀU HOA hợp lại (Dâu tằm, Dứa, Sung)!",
+    "images": [
+      {"file": "cqss_141_quatu_hoi.jpg", "caption": "Quả tụ đại ở cây Hồi (Illicium verum)"},
+      {"file": "cqss_140_quatu_dautay.jpg", "caption": "Quả tụ đóng ở cây Dâu tây"},
+      {"file": "cqss_142_quakep_dautam.jpg", "caption": "Quả kép (quả phức) ở cây Dâu tằm"},
+      {"file": "cqss_143_quakep_dua.jpg", "caption": "Quả kép hình thành từ cả cụm hoa ở cây Dứa"}
+    ],
+    "narration": "Rất nhiều bạn hay nhầm lẫn giữa quả tụ và quả kép, nhưng chỉ cần nhớ đúng nguồn gốc hình thành là sẽ không bao giờ sai. Quả tụ sinh ra từ duy nhất một bông hoa nhưng hoa đó có nhiều lá noãn tách rời nhau, để mỗi lá noãn tự phát triển thành một quả riêng lẻ đứng tụ trên cùng một đế hoa. Ba ví dụ trong bài giảng là quả Hồi gồm các quả đại xếp hình sao tám cánh, quả Dâu tây gồm nhiều quả đóng nhỏ đính trên đế hoa phồng đỏ, và quả Vú dê thuộc họ Na. Trong khi đó, quả kép hay quả phức lại sinh ra từ cả một cụm gồm rất nhiều hoa hợp khối lại thành một quả duy nhất, tiêu biểu nhất là quả Dâu tằm, quả Dứa và quả Sung. Ngoài giá trị lương thực thực phẩm, rất nhiều quả là dược liệu quan trọng trong y học cổ truyền được thầy Triết nêu rõ như Chỉ thực và Chỉ xác từ loài Citrus aurantium, Sơn tra hay Táo mèo Malus doumeri, quả Ké đầu ngựa Xanthium inaequilaterum có gai móc bám, và Thảo quả Amomum aromaticum."
+  },
+  {
+    "id": "49",
+    "part": "bai3",
+    "part_label": "BÀI 3: CƠ QUAN SINH SẢN & DANH PHÁP",
+    "toc_title": "6.1. Hạt: Cấu tạo, Noãn → Hạt, Nội nhũ – Ngoại nhũ & Dược liệu",
+    "toc_level": 2,
+    "layout": "split",
+    "title": "6.1. Hạt: Cấu tạo – Biến đổi từ noãn sang hạt & Ứng dụng",
+    "bullets": [
+      "Hai ngành thực vật có hạt: Ngành Thông (Pinophyta – Hạt trần) & Ngành Ngọc lan (Magnoliophyta – Hạt kín: 1 và 2 lá mầm).",
+      "Các phần của 1 hạt: Vỏ hạt (có thể có áo hạt/tử y, lông, cánh) + Nhân hạt (Cây mầm [rễ, thân, chồi, lá mầm] + Nội nhũ + Ngoại nhũ).",
+      "Biến đổi từ noãn sang hạt:",
+      "• Trứng (1n) + Tinh trùng (1n) → Hợp tử (2n) → CÂY MẦM.",
+      "• Nhân dinh dưỡng cấp 2 (2n) + Tinh trùng (1n) → Tế bào 3n → NỘI NHŨ (tiêu hủy hết hoặc tồn tại dự trữ).",
+      "   – 3 kiểu nội nhũ: Cộng bào (không ngăn vách: Lúa, Bầu bí, Xoài), Tế bào (có vách: Ổi, Đậu), Trung gian (Dừa).",
+      "• Noãn tâm → NGOẠI NHŨ (phần phôi tâm không bị tiêu hóa: Gừng, Tiêu, Sen, Súng, Rau muối, Cẩm chướng).",
+      "• Vỏ noãn → Vỏ hạt.  |  Dược liệu Hạt: Sa tiền tử (Mã đề), Liên nhục (Sen), Bạch biển đậu (Đậu ván trắng), Thảo quyết minh (Cassia tora)."
+    ],
+    "exam_tip": "Nhớ nguồn gốc: Nội nhũ (3n) từ nhân phụ + tinh trùng; Ngoại nhũ (2n) từ NOÃN TÂM không tiêu hóa (Gừng, Tiêu, Sen, Súng)! Nội nhũ trung gian = DỪA (nước dừa cộng bào + cơm dừa tế bào).",
+    "images": [
+      {"file": "cqss_177_cacphan_hat.jpg", "caption": "Sơ đồ cấu tạo các phần của một hạt"},
+      {"file": "cqss_178_hat_cautao.jpg", "caption": "Cấu tạo hạt cây 1 lá mầm và 2 lá mầm"},
+      {"file": "cqss_181_hat_longcanh.jpg", "caption": "Vỏ hạt mang lông và vỏ hạt có cánh giúp phát tán"},
+      {"file": "cqss_176_hat_intro.jpg", "caption": "Hạt trần (ngành Thông) và Hạt kín (ngành Ngọc lan)"}
+    ],
+    "narration": "Chúng ta đi qua cơ quan sinh sản thứ ba là Hạt. Thực vật có hạt gồm hai ngành lớn là ngành Thông Hạt trần và ngành Ngọc lan Hạt kín chia thành lớp Một lá mầm và Hai lá mầm. Một hạt hoàn chỉnh gồm vỏ hạt bên ngoài, đôi khi mang thêm áo hạt hay tử y như ở Nhãn Vải, hoặc mang lông, cánh giúp phát tán xa, và nhân hạt bên trong chứa cây mầm gồm rễ mầm, thân mầm, chồi mầm, lá mầm cùng phần chất dự trữ là nội nhũ và ngoại nhũ. Hãy nhớ thật chắc bốn sự biến đổi từ noãn sang hạt sau thụ tinh kép: tế bào trứng một n kết hợp tinh trùng một n thành hợp tử hai n phát triển thành cây mầm; nhân dinh dưỡng cấp hai hai n kết hợp tinh trùng thứ hai thành tế bào khởi điểm ba n tạo ra nội nhũ. Nội nhũ có thể bị tiêu hủy hết trước khi hạt chín hoặc tồn tại dự trữ chất dinh dưỡng theo ba kiểu: nội nhũ cộng bào phân chia nhân không ngăn vách ở Lúa, Bầu bí, Xoài; nội nhũ tế bào có ngăn vách ở Ổi, Đậu; và nội nhũ trung gian kết hợp cả hai ở quả Dừa. Tiếp theo, một phần noãn tâm không bị tiêu hóa sẽ phát triển thành ngoại nhũ ở các loài Gừng, Tiêu, Sen, Súng, Rau muối và Cẩm chướng; còn vỏ noãn biến thành vỏ hạt. Bốn vị thuốc hạt nổi tiếng trong bài giảng cần nhớ tên khoa học là Sa tiền tử từ Mã đề Plantago major, Liên nhục từ Sen Nelumbo nucifera, Bạch biển đậu từ Đậu ván trắng Lablab purpureus và Thảo quyết minh Cassia tora."
+  },
+  {
+    "id": "50",
+    "part": "bai3",
+    "part_label": "BÀI 3: CƠ QUAN SINH SẢN & DANH PHÁP",
+    "toc_title": "7.1. Phân loại học thực vật: Hệ thống, Phương pháp & Cơ sở",
+    "toc_level": 2,
+    "layout": "split",
+    "title": "7.1. Đại cương Phân loại học thực vật",
+    "bullets": [
+      "Định nghĩa: Sắp xếp sự đa dạng của giới thực vật thành hệ thống, phản ánh mối quan hệ thân thuộc và phương hướng tiến hóa.",
+      "3 loại Hệ thống phân loại:",
+      "• Hệ thống NHÂN TẠO: dựa vào một số đặc điểm chọn tùy tiện nhằm định tên cây dễ dàng (VD: hệ thống Linné dựa trên số lượng nhị).",
+      "• Hệ thống TỰ NHIÊN: dựa trên mối quan hệ tự nhiên và nhiều đặc điểm giống nhau, chưa dựa vào quan hệ lịch sử tiến hóa.",
+      "• Phân loại HỆ THỐNG SINH: quan tâm đến 'cây dòng dõi', nguồn gốc và con đường tiến hóa của giới thực vật.",
+      "Các phương pháp phân loại: Theo công dụng, nhân tạo, so sánh hình thái (quan trọng nhất là cơ quan sinh sản), cổ thực vật học (hóa thạch), phân bố địa lý, sinh hóa, giải phẫu, và phương pháp hiện đại (miễn dịch, tế bào học–di truyền, sinh học phân tử).",
+      "Cơ sở phân loại: Kết hợp cơ quan dinh dưỡng + CƠ QUAN SINH SẢN (tiêu chuẩn quan trọng và đáng tin cậy hàng đầu)."
+    ],
+    "exam_tip": "Nhớ rõ: Hệ thống nhân tạo của Linné dựa vào SỐ LƯỢNG NHỊ; phân loại hiện đại là Phân loại HỆ THỐNG SINH (cây dòng dõi) lấy CƠ QUAN SINH SẢN làm tiêu chuẩn tin cậy hàng đầu!",
+    "images": [
+      {"file": "cqss_123_hoado.jpg", "caption": "Đặc điểm cấu tạo hoa là tiêu chuẩn phân loại ổn định hàng đầu"},
+      {"file": "cqss_176_hat_intro.jpg", "caption": "Phân loại hệ thống sinh dựa trên đặc điểm sinh sản & tiến hóa"}
+    ],
+    "narration": "Chặng cuối cùng của khóa học là chuyên đề Danh pháp và Bậc phân loại thực vật. Phân loại học thực vật là khoa học sắp xếp sự đa dạng khổng lồ của giới thực vật thành một hệ thống trật tự, phản ánh được quan hệ họ hàng thân thuộc và chiều hướng tiến hóa. Lịch sử phân loại trải qua ba hệ thống: hệ thống phân loại nhân tạo chỉ chọn tùy tiện một vài dấu hiệu bên ngoài để dễ tra tên cây, tiêu biểu như hệ thống của Linné phân chia dựa vào số lượng nhị; hệ thống phân loại tự nhiên dựa trên nhiều đặc điểm giống nhau nhưng chưa xét tới nguồn gốc lịch sử; và tiến bộ nhất là phân loại hệ thống sinh, xây dựng 'cây dòng dõi' phản ánh chính xác con đường phát sinh và tiến hóa của giới thực vật. Để phân loại chính xác, các nhà khoa học phải kết hợp nhiều phương pháp từ so sánh hình thái, giải phẫu, cổ thực vật học hóa thạch, địa lý, sinh hóa cho tới miễn dịch, di truyền và sinh học phân tử DNA. Về cơ sở hình thái, bên cạnh đặc điểm cơ quan dinh dưỡng như dạng sống hay kiểu lá, thì cơ quan sinh sản gồm cấu tạo tràng hoa, nhị, vị trí bầu, kiểu đính noãn, quả và số lá mầm luôn là tiêu chuẩn quan trọng và đáng tin cậy bậc nhất."
+  },
+  {
+    "id": "51",
+    "part": "bai3",
+    "part_label": "BÀI 3: CƠ QUAN SINH SẢN & DANH PHÁP",
+    "toc_title": "7.2. Taxon & 6 bậc phân loại cơ bản (Bảng đuôi quy ước Latin)",
+    "toc_level": 2,
+    "layout": "table",
+    "title": "7.2. Taxon & 6 bậc phân loại cơ bản trong Giới Thực vật",
+    "subtitle": "Taxon là nhóm sinh vật có thật được chấp nhận làm đơn vị phân loại ở bất kỳ bậc nào; LOÀI là đơn vị cơ bản nhất",
+    "table": {
+      "headers": ["Thứ tự", "Bậc phân loại (VN)", "Tên Latin", "Đuôi quy ước", "Ví dụ chuẩn"],
+      "rows": [
+        ["1", "Ngành", "Divisio", "-phyta", "Pinophyta (Thông), Magnoliophyta (Ngọc lan)"],
+        ["2", "Lớp", "Classis", "-opsida", "Pinopsida (Lớp Thông), Magnoliopsida"],
+        ["3", "Bộ", "Ordo", "-ales", "Pinales (Bộ Thông), Fabales (Bộ Đậu)"],
+        ["4", "Họ", "Familia", "-aceae", "Pinaceae (Họ Thông), Fabaceae (Họ Đậu)"],
+        ["5", "Chi (Giống)", "Genus", "(danh từ số ít)", "Pinus (Chi Thông), Podocarpus (Thông tre)"],
+        ["6", "Loài (cơ bản nhất)", "Species", "(danh pháp kép)", "Oryza sativa (Lúa)"],
+        ["Phụ", "Phân họ / Tông / Dưới loài", "Subfamilia / Tribus / subsp., var., f.", "-oideae / -eae", "Thứ (varietas – var.), Dạng (forma – f.)"]
+      ]
+    },
+    "exam_tip": "THUỘC LÒNG 6 ĐUÔI QUY ƯỚC (CHẮC CHẮN RA THI!): Ngành (-phyta) → Lớp (-opsida) → Bộ (-ales) → Họ (-aceae) → Phân họ (-oideae) → Tông (-eae)!",
+    "images": [],
+    "narration": "Trang bảng này gần như chắc chắn xuất hiện từ hai đến ba câu hỏi trong mọi đề thi Thực vật Dược, nên bạn cần thuộc nằm lòng. Đầu tiên, khái niệm Taxon dùng để chỉ một nhóm sinh vật có thật được công nhận làm đơn vị phân loại ở bất kỳ cấp độ nào. Trong Giới thực vật Regnum, có đúng sáu bậc phân loại cơ bản xếp từ cao xuống thấp: cao nhất là Ngành Divisio mang đuôi phyta, ví dụ ngành Thông Pinophyta hay ngành Dương xỉ Polypodiophyta; tiếp theo là Lớp Classis mang đuôi opsida, ví dụ lớp Thông Pinopsida; thứ ba là Bộ Ordo mang đuôi ales, ví dụ bộ Thông Pinales hay bộ Đậu Fabales; thứ tư là Họ Familia mang đuôi aceae, ví dụ họ Thông Pinaceae hay họ Đậu Fabaceae; thứ năm là Chi hay Giống Genus không có đuôi cố định, ví dụ chi Pinus hay Podocarpus; và thứ sáu là Loài Species – đơn vị phân loại cơ bản nhất trong tự nhiên, gồm những cá thể giống nhau, giao phối được sinh thế hệ hữu thụ và cách ly sinh sản với loài khác. Ngoài sáu bậc chính còn có các bậc trung gian cần nhớ đuôi là Phân họ Subfamilia đuôi oideae, Tông Tribus đuôi eae, và dưới loài gồm Loài phụ subsp., Thứ varietas viết tắt var. và Dạng forma viết tắt f."
+  },
+  {
+    "id": "52",
+    "part": "bai3",
+    "part_label": "BÀI 3: CƠ QUAN SINH SẢN & DANH PHÁP",
+    "toc_title": "7.3. Quy tắc Danh pháp phân loại & 9 ngành Thực vật bậc cao",
+    "toc_level": 2,
+    "layout": "split",
+    "title": "7.3. Quy tắc Danh pháp phân loại & Các ngành Thực vật",
+    "bullets": [
+      "Quy tắc Danh pháp thực vật quốc tế:",
+      "• Taxon trên bậc chi = Tên chi làm gốc được công nhận + đuôi quy ước tương ứng.",
+      "• Tên CHI: danh từ số ít, viết HOA chữ cái đầu, IN NGHIÊNG; KHÔNG được trùng danh từ kỹ thuật (caulis, radix, folium, rhizoma...); nếu 2 từ phải có dấu gạch nối (Neo-uvaria).",
+      "• Tên LOÀI (Danh pháp kép Latin): gồm 2 từ in nghiêng = Tên chi (viết hoa) + Tính ngữ loài (viết THƯỜNG, nghiêng) + Tên tác giả viết ĐỨNG (có thể viết tắt). Tính ngữ loài KHÔNG được lặp lại hoàn toàn tên chi!",
+      "Phân chia Giới Thực vật:",
+      "• Thực vật BẬC THẤP: 9 ngành Tảo + 1 ngành Địa y (cơ thể chưa phân hóa thân, lá, rễ).",
+      "• Thực vật BẬC CAO (9 ngành): Dương xỉ trần, Thủy dương xỉ, Rêu, Lá thông, Thông đất, Cỏ tháp bút, Dương xỉ, THÔNG (Hạt trần), NGỌC LAN (Hạt kín)."
+    ],
+    "exam_tip": "4 lỗi sai hay bẫy trong câu hỏi Danh pháp: (1) Viết hoa tính ngữ loài → SAI; (2) In nghiêng tên tác giả → SAI; (3) Tính ngữ loài lặp y hệt tên chi → SAI; (4) Tên chi trùng từ kỹ thuật như radix/folium → SAI!",
+    "images": [
+      {"file": "cqss_176_hat_intro.jpg", "caption": "Hai ngành tiến hóa nhất trong 9 ngành thực vật bậc cao: Ngành Thông & Ngành Ngọc lan"}
+    ],
+    "narration": "Về quy tắc đặt tên khoa học hay danh pháp phân loại, bạn cần ghi nhớ ba nguyên tắc cốt lõi. Thứ nhất, tên mọi taxon trên bậc chi đều tạo thành bằng cách ghép gốc tên một chi đại diện được công nhận cộng với đuôi chuẩn của bậc đó. Thứ hai, tên chi phải là một danh từ số ít, viết hoa chữ cái đầu và in nghiêng; không bao giờ được đặt trùng với các danh từ kỹ thuật giải phẫu như caulis, radix, folium hay rhizoma; nếu ghép từ hai từ thì bắt buộc nối bằng dấu gạch nối như Neo-uvaria. Thứ ba, tên loài tuân theo danh pháp kép gồm hai từ tiếng Latin viết in nghiêng: từ thứ nhất là tên chi viết hoa chữ đầu, từ thứ hai là tính ngữ loài luôn viết thường, nếu tính ngữ gồm hai từ cũng phải có dấu gạch nối, và tuyệt đối không được lặp lại y hệt tên chi. Theo sau tên loài là tên tác giả công bố loài đó lần đầu tiên, viết đứng và có thể viết tắt như chữ L chấm của Linné. Cuối cùng, tổng quan giới Thực vật được chia thành nhóm thực vật bậc thấp gồm chín ngành Tảo và một ngành Địa y có cơ thể chưa phân hóa thành rễ, thân, lá; và nhóm thực vật bậc cao gồm chín ngành tiến hóa dần là Dương xỉ trần, Thủy dương xỉ, Rêu, Lá thông, Thông đất, Cỏ tháp bút, Dương xỉ, ngành Thông Hạt trần và ngành Ngọc lan Hạt kín."
+  },
+  {
+    "id": "53",
+    "part": "bai3",
+    "part_label": "BÀI 3: CƠ QUAN SINH SẢN & DANH PHÁP",
+    "toc_title": "Tổng kết & Từ khóa vàng ôn thi Bài 3",
+    "toc_level": 2,
+    "layout": "cheat",
+    "title": "TỔNG KẾT & TỪ KHÓA VÀNG ÔN THI – BÀI 3",
+    "subtitle": "Hệ thống hóa nhanh trọng tâm chuyên đề Cơ quan sinh sản (Hoa – Quả – Hạt) & Danh pháp",
+    "bullets": [
+      "Cụm hoa: Vô hạn (Chùm, Bông, Bông mo, Ngù, Tán, Đầu) ≠ Có hạn / Xim (1 ngả đinh ốc/bọ cạp, 2 ngả, nhiều ngả, Xim co).",
+      "Đế hoa: Chén (Hoa hồng, Kim anh), Nón (Ngọc lan, Hoàng liên); Đài mào lông (họ Cúc); Đài đồng trưởng (Thù lù).",
+      "Tràng hoa: Không đều RỜI (Lan, Bướm) ≠ Không đều LIỀN (Môi, Lưỡi nhỏ, Mặt nạ); Tiền khai CỜ (phân họ Đậu) ≠ THÌA (phân họ Vang).",
+      "Vị trí bầu: Bầu trên (Cà chua) – Bầu giữa (Mướp rừng) – Bầu dưới (Bí, Mướp).",
+      "7 kiểu Đính noãn: Mép (Đậu) | Vách/Bên (Cải, Bầu bí, Thuốc phiện) | Trung trụ nhiều ô (Cam, Cà, Bông) | Trung tâm 1 ô không vách (Cẩm chướng) | Gốc (Cúc, Lúa, Rau răm) | Nóc (Hoa tán, Dâu tằm) | Phiến (Súng).",
+      "Quả khô: Bế (vỏ quả KHÔNG dính vỏ hạt – họ Cúc) ≠ Dĩnh quả (DÍNH vỏ hạt – họ Lúa); Đại (1 đường) ≠ Đậu (2 đường).",
+      "Quả Tụ (1 hoa, nhiều lá noãn rời: Hồi, Dâu tây, Vú dê) ≠ Quả Kép (nhiều hoa: Dâu tằm, Dứa, Sung).",
+      "Hạt: Nội nhũ 3n (Cộng bào: Lúa; Tế bào: Đậu; Trung gian: Dừa); Ngoại nhũ từ Noãn tâm (Gừng, Tiêu, Sen, Súng).",
+      "6 bậc & đuôi: Ngành (-phyta) → Lớp (-opsida) → Bộ (-ales) → Họ (-aceae) → Chi → Loài; Phân họ (-oideae), Tông (-eae).",
+      "Danh pháp kép: Tên chi (Hoa, nghiêng) + tính ngữ loài (thường, nghiêng, không lặp tên chi) + Tác giả (đứng); 9 ngành thực vật bậc cao."
+    ],
+    "images": [],
+    "narration": "Hãy điểm nhanh mười từ khóa vàng chốt hạ Bài ba. Một: cụm hoa vô hạn nở từ dưới lên hay ngoài vào, còn cụm hoa có hạn Xim nở từ đỉnh xuống hay giữa ra. Hai: đế hoa hình chén ở Hoa hồng Kim anh, hình nón ở Ngọc lan Hoàng liên; đài mào lông ở họ Cúc. Ba: tràng hình bướm và hình lan là không đều rời, còn hình môi lưỡi nhỏ mặt nạ là không đều liền; tiền khai cờ có cánh cờ phủ ngoài, tiền khai thìa có cánh cờ nằm trong. Bốn: bầu trên ở Cà chua, bầu giữa ở Mướp rừng, bầu dưới ở Bí Mướp. Năm: phân biệt rạch ròi bảy kiểu đính noãn, đặc biệt đính noãn trung trụ nhiều ô có vách ngăn khác hoàn toàn đính noãn trung tâm một ô không vách ngăn. Sáu: quả bế vỏ quả không dính vỏ hạt còn dĩnh quả dính chặt vỏ hạt; quả đại nứt một đường còn quả đậu nứt hai đường. Bảy: quả tụ từ một hoa nhiều lá noãn rời như Hồi, Dâu tây; quả kép từ nhiều hoa như Dâu tằm, Dứa, Sung. Tám: nội nhũ hình thành từ thụ tinh kép mang bộ ba n còn ngoại nhũ từ noãn tâm không bị tiêu hóa. Chín: thuộc vanh vách bộ đuôi phyta, opsida, ales, aceae, oideae, eae. Và mười: danh pháp kép gồm tên chi viết hoa in nghiêng, tính ngữ loài viết thường in nghiêng và tên tác giả viết đứng."
+  },
+  {
+    "id": "54",
+    "part": "summary",
+    "part_label": "TỔNG KẾT TOÀN KHÓA",
+    "toc_title": "Tổng kết toàn khóa 3 bài & Lời chúc ôn thi",
+    "toc_level": 1,
+    "layout": "cheat",
+    "title": "TỔNG KẾT TOÀN KHÓA 3 BÀI – CHIẾN LƯỢC ÔN THI ĐẠT ĐIỂM CAO",
+    "subtitle": "Kết nối mạch kiến thức xuyên suốt: Tế bào & Mô → Cơ quan sinh dưỡng Rễ → Cơ quan sinh sản & Danh pháp",
+    "bullets": [
+      "Mạch liên kết 1 – Từ Mô đến Vi phẫu Rễ: Nắm vững Tầng sinh bần–lục bì & Tượng tầng ở Bài 1 giúp đọc thông suốt cấu tạo cấp 2 (Chu bì, Gỗ 2 chiếm tâm, Hậu thể) ở Bài 2.",
+      "Mạch liên kết 2 – Từ Biến đổi vách đến Nhận diện Lớp Ngọc lan vs Lớp Hành: Suberin tạo đai Caspary (Ngọc lan) & tầng suberoid (Hành); Lignin tạo nội bì hình chữ U & lớp mạc Velamen.",
+      "Mạch liên kết 3 – Từ Cơ quan sinh sản đến Phân loại: Tiền khai hoa, Vị trí bầu, 7 kiểu đính noãn và Kiểu quả là chìa khóa nhận diện các họ dược liệu lớn (Đậu, Cúc, Cà, Hoa tán, Bầu bí, Hoa môi).",
+      "Cách dùng video hiệu quả: Sử dụng Mục lục bấm nhảy trên trang GitHub Pages để xem lại đúng từng phần còn yếu, kết hợp đối chiếu trực tiếp các hình vi phẫu gốc từ bài giảng thầy Triết.",
+      "Chúc các bạn ôn tập thật vững vàng và đạt kết quả cao nhất trong kỳ thi học phần Thực vật Dược!"
+    ],
+    "images": [],
+    "narration": "Như vậy chúng ta đã hoàn thành trọn vẹn hành trình tổng hợp hơn ba mươi phút xuyên suốt cả ba chuyên đề trọng tâm của học phần Thực vật Dược. Khi ôn thi, bạn hãy luôn xâu chuỗi ba bài thành một mạch thống nhất thay vì học vẹt rời rạc: kiến thức về sự hóa bần, hóa gỗ và hai tầng phát sinh thứ cấp ở Bài một chính là chìa khóa giải thích toàn bộ sự khác biệt giữa rễ cấp một, cấp hai và rễ bất thường ở Bài hai; còn hình thái hoa, bảy kiểu đính noãn, các loại quả và bộ đuôi danh pháp ở Bài ba sẽ mở đường trực tiếp cho bạn sang chương Phân loại các họ thực vật làm thuốc. Hãy tận dụng thanh mục lục tương tác trên trang GitHub Pages hoặc các dấu mốc chương ngay trong tệp video MP4 để tua nhanh về từng bảng so sánh và từng ảnh vi phẫu bất cứ khi nào cần ôn gấp trước giờ thi. Chúc bạn học thật chắc, nhớ thật lâu và đạt điểm thật cao trong kỳ thi Thực vật Dược sắp tới!"
+  }
+]
