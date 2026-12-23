@@ -17,7 +17,7 @@ concurrency:
 jobs:
   build-and-release:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 25
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -40,7 +40,7 @@ jobs:
 
       - name: Build 30+ minute HD video, subtitles & interactive TOC player
         run: |
-          python scripts/build_video.py
+          python -u scripts/build_video.py
           ls -lh dist/ site/
 
       - name: Publish MP4 & TOC to GitHub Release (v1.0)

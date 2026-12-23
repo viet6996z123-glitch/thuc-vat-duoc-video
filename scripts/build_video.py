@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Build full 30+ minute HD lecture video for Thực Vật Dược (3 lessons)
-using authentic extracted PPTX images, Vietnamese Neural TTS (with gTTS fallback),
+using authentic extracted PPTX images, Vietnamese Neural TTS (with fast gTTS fallback),
 Playwright Chromium slide rendering, and FFmpeg chaptered MP4 assembly.
 """
 
@@ -32,8 +32,12 @@ SITE_DIR = ROOT / "site"
 PART_FILES = ["part1_mote.json", "part2_re.json", "part3_cqss.json"]
 VIDEO_FILENAME = "Thuc_Vat_Duoc_Tong_Hop_3_Bai.mp4"
 TTS_VOICE = "vi-VN-NamMinhNeural"
-TTS_RATE = "+4%"  # Natural crisp university lecture pace -> ~40-48 min total
+TTS_RATE = "+4%"
 MIN_DURATION_SEC = 1830.0  # Strictly >= 30m 30s
+
+
+def log(msg: str):
+    print(msg, flush=True)
 
 
 def fmt_time(seconds: float) -> str:
@@ -57,11 +61,13 @@ def fmt_srt(seconds: float) -> str:
     return fmt_vtt(seconds).replace(".", ",")
 
 
-def run_cmd(cmd, check=True):
-    res = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+def run_cmd(cmd, check=True, timeout=180):
+    res = subprocess.run(
+        cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, timeout=timeout
+    )
     if check and res.returncode != 0:
-        print(f"COMMAND FAILED: {' '.join(map(str, cmd))}", file=sys.stderr)
-        print(res.stderr[-2000:], file=sys.stderr)
+        log(f"COMMAND FAILED: {' '.join(map(str, cmd))}")
+        log(res.stderr[-2000:])
         raise RuntimeError(f"Command failed with exit code {res.returncode}")
     return res
 
@@ -70,7 +76,7 @@ def probe_duration(path: Path) -> float:
     res = run_cmd([
         "ffprobe", "-v", "error", "-show_entries", "format=duration",
         "-of", "default=noprint_wrappers=1:nokey=1", str(path)
-    ])
+    ], timeout=30)
     return float(res.stdout.strip())
 
 
@@ -94,7 +100,7 @@ def unpack_images(slides):
                 missing.append(f"{s['id']}:{im['file']}")
     if missing:
         raise FileNotFoundError(f"Missing slide images: {missing}")
-    print(f"[OK] Unpacked images to {IMG_DIR}; verified all slide image references.")
+    log(f"[OK] Unpacked images to {IMG_DIR}; verified all slide image references.")
 
 
 async def synth_edge_tts(text: str, out_mp3: Path, voice: str = TTS_VOICE, rate: str = TTS_RATE):
@@ -109,88 +115,107 @@ def synth_gtts(text: str, out_mp3: Path):
     tts.save(str(out_mp3))
 
 
-async def generate_one_audio(slide: dict, sem: asyncio.Semaphore, edge_state: dict):
+async def test_edge_tts_available() -> bool:
+    probe_mp3 = AUDIO_DIR / "_probe_edge.mp3"
+    try:
+        await asyncio.wait_for(synth_edge_tts("Xin chào các bạn sinh viên Dược.", probe_mp3), timeout=15)
+        ok = probe_mp3.exists() and probe_mp3.stat().st_size > 1000
+        probe_mp3.unlink(missing_ok=True)
+        return ok
+    except Exception as e:
+        log(f"[INFO] edge-tts probe failed ({e}); will use gTTS Vietnamese voice.")
+        probe_mp3.unlink(missing_ok=True)
+        return False
+
+
+async def generate_one_audio(slide: dict, edge_state: dict):
     sid = slide["id"]
     raw_mp3 = AUDIO_DIR / f"raw_{sid}.mp3"
     norm_wav = AUDIO_DIR / f"audio_{sid}.wav"
     text = slide["narration"].strip()
 
-    async with sem:
-        success = False
-        if not edge_state["disabled"]:
-            for attempt in range(3):
-                try:
-                    await synth_edge_tts(text, raw_mp3)
-                    if raw_mp3.exists() and raw_mp3.stat().st_size > 2000:
-                        success = True
-                        break
-                except Exception as e:
-                    print(f"[WARN] edge-tts slide {sid} attempt {attempt+1} failed: {e}")
-                    await asyncio.sleep(2 * (attempt + 1))
-            if not success:
-                edge_state["failures"] += 1
-                if edge_state["failures"] >= 3:
-                    print("[WARN] Switching remaining slides to gTTS fallback.")
-                    edge_state["disabled"] = True
-
+    success = False
+    if not edge_state["disabled"]:
+        for attempt in range(2):
+            try:
+                await asyncio.wait_for(synth_edge_tts(text, raw_mp3), timeout=30)
+                if raw_mp3.exists() and raw_mp3.stat().st_size > 2000:
+                    success = True
+                    break
+            except Exception as e:
+                log(f"[WARN] edge-tts slide {sid} attempt {attempt+1} failed: {e}")
+                await asyncio.sleep(1.5)
         if not success:
-            for attempt in range(3):
-                try:
-                    await asyncio.to_thread(synth_gtts, text, raw_mp3)
-                    if raw_mp3.exists() and raw_mp3.stat().st_size > 2000:
-                        success = True
-                        break
-                except Exception as e:
-                    print(f"[WARN] gTTS slide {sid} attempt {attempt+1} failed: {e}")
-                    await asyncio.sleep(2 * (attempt + 1))
+            edge_state["failures"] += 1
+            if edge_state["failures"] >= 2:
+                log("[WARN] Disabling edge-tts for remaining slides -> switching to gTTS.")
+                edge_state["disabled"] = True
 
-        if not success:
-            raise RuntimeError(f"Failed to synthesize audio for slide {sid}")
+    if not success:
+        for attempt in range(3):
+            try:
+                await asyncio.wait_for(asyncio.to_thread(synth_gtts, text, raw_mp3), timeout=45)
+                if raw_mp3.exists() and raw_mp3.stat().st_size > 2000:
+                    success = True
+                    break
+            except Exception as e:
+                log(f"[WARN] gTTS slide {sid} attempt {attempt+1} failed: {e}")
+                await asyncio.sleep(2 * (attempt + 1))
 
-    # Normalize to clean 24kHz mono WAV with 0.35s lead-in and natural pause after narration
+    if not success:
+        raise RuntimeError(f"Failed to synthesize audio for slide {sid}")
+
+    raw_dur = probe_duration(raw_mp3)
     pause_after = 1.6 if slide["layout"] in ("cover", "toc", "section", "cheat") else 1.15
+    target_dur = raw_dur + 0.35 + pause_after
+
+    # Explicit -t prevents any possibility of infinite apad stream hang across FFmpeg versions
     run_cmd([
         "ffmpeg", "-y", "-i", str(raw_mp3),
-        "-af", f"adelay=350:all=1,apad=pad_dur={pause_after},loudnorm=I=-16:TP=-1.5:LRA=11",
+        "-af", "adelay=350:all=1,apad",
+        "-t", f"{target_dur:.3f}",
         "-ar", "24000", "-ac", "1", "-c:a", "pcm_s16le",
         str(norm_wav)
-    ])
+    ], timeout=60)
     dur = probe_duration(norm_wav)
-    print(f"  Audio slide {sid}: {dur:.2f}s ({slide['toc_title']})")
+    engine = "gTTS" if edge_state["disabled"] else "edge-tts"
+    log(f"  Audio slide {sid}/54 [{engine}]: {dur:.2f}s ({slide['toc_title']})")
     return sid, dur
 
 
 async def generate_all_audio(slides):
     AUDIO_DIR.mkdir(parents=True, exist_ok=True)
-    sem = asyncio.Semaphore(2)
-    edge_state = {"failures": 0, "disabled": False}
+    edge_ok = await test_edge_tts_available()
+    edge_state = {"failures": 0, "disabled": not edge_ok}
+    log(f"[INFO] TTS engine selected: {'edge-tts (' + TTS_VOICE + ')' if edge_ok else 'gTTS (vi)'}")
+
     durations = {}
     for slide in slides:
-        sid, dur = await generate_one_audio(slide, sem, edge_state)
+        sid, dur = await generate_one_audio(slide, edge_state)
         durations[sid] = dur
 
     total = sum(durations.values())
-    print(f"[INFO] Initial total duration: {fmt_time(total)} ({total:.1f}s)")
+    log(f"[INFO] Initial total duration: {fmt_time(total)} ({total:.1f}s)")
 
-    # Guarantee strictly >= 30m 30s if ever unexpectedly short
     if total < MIN_DURATION_SEC:
         deficit = MIN_DURATION_SEC - total
         extra_per_slide = round(deficit / len(slides), 2)
-        print(f"[INFO] Adding {extra_per_slide}s visual review pause per slide to exceed 30m minimum.")
+        log(f"[INFO] Adding {extra_per_slide}s visual review pause per slide to exceed 30m minimum.")
         for slide in slides:
             sid = slide["id"]
             wav = AUDIO_DIR / f"audio_{sid}.wav"
             tmp = AUDIO_DIR / f"audio_{sid}_pad.wav"
+            new_t = durations[sid] + extra_per_slide
             run_cmd([
                 "ffmpeg", "-y", "-i", str(wav),
-                "-af", f"apad=pad_dur={extra_per_slide}",
+                "-af", "apad", "-t", f"{new_t:.3f}",
                 "-ar", "24000", "-ac", "1", "-c:a", "pcm_s16le",
                 str(tmp)
-            ])
+            ], timeout=60)
             shutil.move(tmp, wav)
             durations[sid] = probe_duration(wav)
         total = sum(durations.values())
-        print(f"[INFO] Adjusted total duration: {fmt_time(total)} ({total:.1f}s)")
+        log(f"[INFO] Adjusted total duration: {fmt_time(total)} ({total:.1f}s)")
 
     return durations
 
@@ -223,11 +248,9 @@ def compute_timeline_and_subtitles(slides, durations):
             "images": slide.get("images", []),
         })
 
-        # Split narration into clean subtitle cues proportional to character length
         speech_start = start + 0.35
         speech_dur = max(1.0, dur - 1.5)
         raw_sents = [s.strip() for s in re.split(r"(?<=[.!?;:])\s+", slide["narration"].strip()) if s.strip()]
-        # Break very long sentences at commas if > 110 chars
         cues = []
         for s in raw_sents:
             if len(s) <= 115:
@@ -262,7 +285,6 @@ def compute_timeline_and_subtitles(slides, durations):
 
         cursor = end
 
-    # Write FFmpeg chapter metadata
     meta_lines = [
         ";FFMETADATA1",
         "title=Thực Vật Dược - Tổng Hợp 3 Chuyên Đề Trọng Tâm (PGS.TS. Nguyễn Thành Triết)",
@@ -293,7 +315,6 @@ def compute_timeline_and_subtitles(slides, durations):
         encoding="utf-8"
     )
 
-    # Human-readable TOC timestamps file
     toc_txt = [
         "MỤC LỤC VIDEO TỔNG HỢP THỰC VẬT DƯỢC (3 BÀI TRỌNG TÂM)",
         f"Tổng thời lượng: {fmt_time(cursor)} | Số slide: {len(chapters)}",
@@ -304,7 +325,7 @@ def compute_timeline_and_subtitles(slides, durations):
         prefix = "\n" if ch["toc_level"] == 1 else "  "
         toc_txt.append(f"{prefix}{ch['start_str']}  {ch['toc_title']}")
     (DIST_DIR / "muc_luc_timestamps.txt").write_text("\n".join(toc_txt), encoding="utf-8")
-    print(f"[OK] Timeline & subtitles computed: {len(chapters)} chapters, total {fmt_time(cursor)}.")
+    log(f"[OK] Timeline & subtitles computed: {len(chapters)} chapters, total {fmt_time(cursor)}.")
     return chapters, cursor
 
 
@@ -429,7 +450,6 @@ def render_slide_html(slide: dict, idx: int, total: int, chapters: list, total_d
       text-align: center; line-height: 1.25; flex-shrink: 0;
     }}
 
-    /* Table layout */
     .table-body {{ flex: 1; display: flex; flex-direction: column; gap: 10px; min-height: 0; }}
     .table-split {{ flex: 1; display: grid; grid-template-columns: 62% 38%; gap: 16px; min-height: 0; }}
     .table-full {{ flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0; }}
@@ -448,7 +468,6 @@ def render_slide_html(slide: dict, idx: int, total: int, chapters: list, total_d
     table.cmp tr:nth-child(even) td {{ background: #f8fafc; }}
     table.cmp td:first-child {{ font-weight: 700; color: {th['bg']}; }}
 
-    /* Cheat layout */
     .cheat-grid {{
       flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 14px;
       align-content: start; margin-top: 4px;
@@ -465,7 +484,6 @@ def render_slide_html(slide: dict, idx: int, total: int, chapters: list, total_d
     }}
     .cheat-txt {{ font-size: 13.5px; line-height: 1.38; color: #1e293b; }}
 
-    /* Cover & Section layouts */
     .hero {{
       flex: 1; background: linear-gradient(135deg, {th['bg']} 0%, {th['accent']} 100%);
       color: #fff; padding: 30px 38px; display: flex; flex-direction: column; justify-content: space-between;
@@ -491,7 +509,6 @@ def render_slide_html(slide: dict, idx: int, total: int, chapters: list, total_d
     }}
     .hero-img-card .img-cap {{ color: #0f172a; font-size: 12px; margin-top: 6px; }}
 
-    /* TOC layout */
     .toc-cols {{
       flex: 1; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; min-height: 0; margin-top: 4px;
     }}
@@ -501,7 +518,7 @@ def render_slide_html(slide: dict, idx: int, total: int, chapters: list, total_d
       box-shadow: 0 2px 6px rgba(15,23,42,0.06);
     }}
     .toc-col-hdr {{
-      padding: 9px 12px; color: #fff; font-weight: 800; font-size: 13.5px;
+      padding: 8px 12px; color: #fff; font-weight: 800; font-size: 13px;
       display: flex; justify-content: space-between; align-items: center;
     }}
     .toc-list {{ padding: 6px 8px; list-style: none; display: flex; flex-direction: column; gap: 2.5px; overflow: hidden; }}
@@ -663,7 +680,6 @@ def render_slide_html(slide: dict, idx: int, total: int, chapters: list, total_d
           {footer_html}
         </body></html>"""
 
-    # Default: split layout
     bullets = slide.get("bullets", [])
     total_chars = sum(len(b) for b in bullets)
     if len(bullets) >= 8 or total_chars > 650:
@@ -712,7 +728,7 @@ async def render_all_slides(slides, chapters, total_dur):
             await page.goto(h_path.resolve().as_uri(), wait_until="load")
             await page.screenshot(path=str(png_path), type="png")
         await browser.close()
-    print(f"[OK] Rendered {len(slides)} HD slides (1280x720) with Playwright Chromium.")
+    log(f"[OK] Rendered {len(slides)} HD slides (1280x720) with Playwright Chromium.")
 
 
 def encode_segment(slide: dict):
@@ -721,7 +737,6 @@ def encode_segment(slide: dict):
     wav = AUDIO_DIR / f"audio_{sid}.wav"
     seg = SEGS_DIR / f"seg_{sid}.mp4"
     dur = probe_duration(wav)
-    # Subtle smooth fade-in (0.3s) and fade-out (0.3s)
     fade_out_st = max(0.3, dur - 0.3)
     vf = f"fade=t=in:st=0:d=0.3,fade=t=out:st={fade_out_st:.2f}:d=0.3"
     run_cmd([
@@ -729,18 +744,19 @@ def encode_segment(slide: dict):
         "-loop", "1", "-framerate", "6", "-i", str(img),
         "-i", str(wav),
         "-vf", vf,
-        "-c:v", "libx264", "-tune", "stillimage", "-preset", "veryfast", "-crf", "24",
+        "-c:v", "libx264", "-tune", "stillimage", "-preset", "ultrafast", "-crf", "24",
         "-pix_fmt", "yuv420p", "-g", "30", "-video_track_timescale", "12000",
         "-c:a", "aac", "-b:a", "64k", "-ar", "24000", "-ac", "1",
-        "-shortest", "-t", f"{dur:.3f}",
+        "-t", f"{dur:.3f}",
         str(seg)
-    ])
+    ], timeout=180)
+    log(f"  Encoded segment {sid}/54 ({dur:.1f}s)")
     return sid
 
 
 def assemble_video(slides):
     SEGS_DIR.mkdir(parents=True, exist_ok=True)
-    print(f"[INFO] Encoding {len(slides)} video segments in parallel...")
+    log(f"[INFO] Encoding {len(slides)} video segments in parallel...")
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex:
         list(ex.map(encode_segment, slides))
 
@@ -757,11 +773,11 @@ def assemble_video(slides):
         "-map_metadata", "1", "-map_chapters", "1",
         "-c", "copy", "-movflags", "+faststart",
         str(final_mp4)
-    ])
+    ], timeout=120)
 
     dur = probe_duration(final_mp4)
     size_mb = final_mp4.stat().st_size / (1024 * 1024)
-    print(f"[SUCCESS] Final video: {final_mp4.name} | Duration: {fmt_time(dur)} ({dur:.1f}s) | Size: {size_mb:.2f} MB")
+    log(f"[SUCCESS] Final video: {final_mp4.name} | Duration: {fmt_time(dur)} ({dur:.1f}s) | Size: {size_mb:.2f} MB")
     if dur < 1800:
         raise RuntimeError(f"Video duration {dur:.1f}s is under required 30 minutes (1800s)!")
     return final_mp4, dur, size_mb
@@ -770,18 +786,16 @@ def assemble_video(slides):
 async def main():
     t0 = time.time()
     slides = load_slides()
-    print(f"[INFO] Loaded {len(slides)} slides across 3 lessons.")
+    log(f"[INFO] Loaded {len(slides)} slides across 3 lessons.")
     unpack_images(slides)
     durations = await generate_all_audio(slides)
     chapters, total_dur = compute_timeline_and_subtitles(slides, durations)
     await render_all_slides(slides, chapters, total_dur)
     final_mp4, dur, size_mb = assemble_video(slides)
 
-    # Also build GitHub Pages site
     import generate_web
     generate_web.build_site(DIST_DIR, SITE_DIR, VIDEO_FILENAME, size_mb)
-
-    print(f"[DONE] Total build time: {time.time() - t0:.1f}s")
+    log(f"[DONE] Total build time: {time.time() - t0:.1f}s")
 
 
 if __name__ == "__main__":
