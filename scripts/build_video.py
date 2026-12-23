@@ -353,7 +353,7 @@ def render_slide_html(slide: dict, idx: int, total: int, chapters: list, total_d
     * {{ box-sizing: border-box; margin: 0; padding: 0; }}
     body {{
       width: 1280px; height: 720px; overflow: hidden;
-      font-family: 'Noto Sans', 'DejaVu Sans', Arial, sans-serif;
+      font-family: 'Be Vietnam Pro', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif;
       background: #f8fafc; color: #0f172a;
       display: flex; flex-direction: column;
     }}
@@ -718,14 +718,31 @@ async def render_all_slides(slides, chapters, total_dur):
     html_dir.mkdir(parents=True, exist_ok=True)
 
     async with async_playwright() as p:
-        browser = await p.chromium.launch()
+        chrome_bin = (
+            shutil.which("google-chrome")
+            or shutil.which("google-chrome-stable")
+            or shutil.which("chromium")
+            or shutil.which("chromium-browser")
+        )
+        if chrome_bin:
+            log(f"[INFO] Launching pre-installed browser: {chrome_bin}")
+            browser = await p.chromium.launch(executable_path=chrome_bin, args=["--no-sandbox"])
+        else:
+            log("[INFO] Launching Playwright bundled Chromium...")
+            browser = await p.chromium.launch(args=["--no-sandbox"])
         page = await browser.new_page(viewport={"width": 1280, "height": 720}, device_scale_factor=1)
         for idx, slide in enumerate(slides):
             sid = slide["id"]
             h_path = html_dir / f"slide_{sid}.html"
             png_path = SLIDES_DIR / f"slide_{sid}.png"
-            h_path.write_text(render_slide_html(slide, idx, len(slides), chapters, total_dur), encoding="utf-8")
-            await page.goto(h_path.resolve().as_uri(), wait_until="load")
+            html_doc = render_slide_html(slide, idx, len(slides), chapters, total_dur)
+            font_link = '<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">'
+            html_doc = html_doc.replace('<meta charset="utf-8">', f'<meta charset="utf-8">{font_link}', 1)
+            h_path.write_text(html_doc, encoding="utf-8")
+            try:
+                await page.goto(h_path.resolve().as_uri(), wait_until="networkidle", timeout=10000)
+            except Exception:
+                await page.goto(h_path.resolve().as_uri(), wait_until="load", timeout=15000)
             await page.screenshot(path=str(png_path), type="png")
         await browser.close()
     log(f"[OK] Rendered {len(slides)} HD slides (1280x720) with Playwright Chromium.")
